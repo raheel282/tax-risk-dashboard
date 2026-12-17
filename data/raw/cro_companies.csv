@@ -1,0 +1,1001 @@
+company_num,company_name,company_status,company_reg_date,company_type,nace_v2_code,sector_code,county,data_source
+100610,Westlink Manufacturing DAC,Normal,2000-10-29,LTD - Private Company Limited by Shares,2511,MANU,Wexford,synthetic
+101075,Boyne Hotels DAC,Normal,2014-06-01,LTD - Private Company Limited by Shares,5610,HOSP,Westmeath,synthetic
+101473,Millstream Accountants Limited,Normal,2016-12-08,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+102904,Drumlin Engineering Services Limited,Normal,2011-05-21,LTD - Private Company Limited by Shares,6920,PROF,Meath,synthetic
+103438,Boyne Consulting DAC,Normal,2003-08-11,LTD - Private Company Limited by Shares,6920,PROF,Donegal,synthetic
+103730,Inishfree Holdings DAC,Normal,2005-03-19,LTD - Private Company Limited by Shares,6820,PROP,Laois,synthetic
+103981,Northgate Restaurants Limited,Normal,2014-03-29,LTD - Private Company Limited by Shares,5610,HOSP,Tipperary,synthetic
+103997,Seaview Design Limited,Normal,2012-10-08,LTD - Private Company Limited by Shares,6920,PROF,Cork,synthetic
+105234,Dunmore Civil Engineering Limited,Normal,2004-07-01,LTD - Private Company Limited by Shares,4120,CONS,Louth,synthetic
+106306,Abbeyview Data Systems Limited,Normal,1995-10-28,LTD - Private Company Limited by Shares,6201,ICT,Galway,synthetic
+108308,Glenbrook Outlets Limited,Normal,2015-10-30,LTD - Private Company Limited by Shares,4719,RETL,Kildare,synthetic
+109210,Brackenridge Wholesale DAC,Normal,2010-09-28,LTD - Private Company Limited by Shares,4690,WHOL,Dublin,synthetic
+110504,Boyne Imports Limited,Normal,2000-03-27,LTD - Private Company Limited by Shares,4690,WHOL,Louth,synthetic
+110586,Glenbrook Advisory Limited,Normal,2000-06-30,LTD - Private Company Limited by Shares,6920,PROF,Longford,synthetic
+110709,Liffey Restaurants Limited,Normal,1997-07-29,LTD - Private Company Limited by Shares,5610,HOSP,Cork,synthetic
+111080,Westlink Advisory Limited,Normal,2010-03-29,LTD - Private Company Limited by Shares,6920,PROF,Clare,synthetic
+111103,Corrib Accountants Limited,Normal,2002-09-13,LTD - Private Company Limited by Shares,6920,PROF,Meath,synthetic
+111685,Carraig Builders DAC,Normal,1995-09-15,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+111781,Rathcool Manufacturing Limited,Normal,2003-04-17,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+112014,Bramblehill Trading Limited,Normal,2016-07-19,LTD - Private Company Limited by Shares,4690,WHOL,Monaghan,synthetic
+112429,Cairn Stores Limited,Normal,1991-11-30,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+112642,Ardmore Inns Limited,Normal,1997-07-04,LTD - Private Company Limited by Shares,5610,HOSP,Donegal,synthetic
+112802,Kilbrack Inns Limited,Normal,2004-08-05,LTD - Private Company Limited by Shares,5610,HOSP,Dublin,synthetic
+113355,Liffey Construction Limited,Normal,2003-12-01,LTD - Private Company Limited by Shares,4120,CONS,Leitrim,synthetic
+113473,Ballyhale Imports Limited,Normal,1998-11-28,LTD - Private Company Limited by Shares,4690,WHOL,Kilkenny,synthetic
+115760,Dunmore Developments Limited,Normal,2015-08-04,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+116013,Greenane Home & Garden Limited,Normal,2006-02-14,LTD - Private Company Limited by Shares,4719,RETL,Louth,synthetic
+116145,Copperbeech Builders Limited,Normal,2011-04-03,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+116440,Ashgrove Logistics Limited,Normal,2001-10-11,LTD - Private Company Limited by Shares,4941,TRAN,Dublin,synthetic
+117274,Harbour Accountants Limited,Normal,2003-09-19,LTD - Private Company Limited by Shares,6920,PROF,Cork,synthetic
+117841,Inishfree Holdings Limited,Normal,2012-01-05,LTD - Private Company Limited by Shares,6820,PROP,Cork,synthetic
+118996,Fernhill Construction Limited,Normal,2005-05-15,LTD - Private Company Limited by Shares,4120,CONS,Westmeath,synthetic
+119402,Tullow Engineering Services Limited,Normal,2011-11-06,LTD - Private Company Limited by Shares,6920,PROF,Cork,synthetic
+119539,Greenane Imports DAC,Normal,2006-05-06,LTD - Private Company Limited by Shares,4690,WHOL,Louth,synthetic
+119665,Millstream Manufacturing Limited,Normal,2014-11-09,LTD - Private Company Limited by Shares,2511,MANU,Cork,synthetic
+120089,Knockmore Manufacturing Limited,Normal,2005-11-28,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+122729,Knockmore Distribution Limited,Normal,2007-10-20,LTD - Private Company Limited by Shares,4690,WHOL,Mayo,synthetic
+123033,Millstream Medical DAC,Normal,2009-05-02,LTD - Private Company Limited by Shares,8621,HLTH,Louth,synthetic
+123820,Hazelwood Data Systems Limited,Normal,1992-04-22,LTD - Private Company Limited by Shares,6201,ICT,Kerry,synthetic
+123896,Copperbeech Technologies Limited,Normal,2006-09-04,LTD - Private Company Limited by Shares,6201,ICT,Dublin,synthetic
+124038,Ballyhale Engineering DAC,Normal,2011-12-11,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+124506,Fernhill Technologies Limited,Normal,1997-07-04,LTD - Private Company Limited by Shares,6201,ICT,Waterford,synthetic
+125283,Silverstrand Stores Limited,Normal,1991-11-29,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+125698,Castlepark Catering Limited,Normal,1993-09-03,LTD - Private Company Limited by Shares,5610,HOSP,Cork,synthetic
+126700,Westlink Restaurants DAC,Normal,2014-01-05,LTD - Private Company Limited by Shares,5610,HOSP,Galway,synthetic
+126942,Castlepark Foods Limited,Normal,2015-02-06,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+129225,Harbour Foods Limited,Normal,1998-10-01,LTD - Private Company Limited by Shares,2511,MANU,Louth,synthetic
+129627,Glenbrook Lettings DAC,Normal,1998-06-07,LTD - Private Company Limited by Shares,6820,PROP,Dublin,synthetic
+130400,Clonmore Builders Limited,Normal,1996-06-17,LTD - Private Company Limited by Shares,4120,CONS,Limerick,synthetic
+130716,Carraig Retail DAC,Normal,1990-03-29,LTD - Private Company Limited by Shares,4719,RETL,Leitrim,synthetic
+131189,Atlantic Accountants DAC,Normal,2005-08-02,LTD - Private Company Limited by Shares,6920,PROF,Cork,synthetic
+132092,Tullow Advisory Limited,Normal,1993-06-09,LTD - Private Company Limited by Shares,6920,PROF,Louth,synthetic
+132289,Liffey Groundworks DAC,Normal,1992-11-19,LTD - Private Company Limited by Shares,4120,CONS,Carlow,synthetic
+132683,Hazelwood Stores DAC,Normal,2009-08-30,LTD - Private Company Limited by Shares,4719,RETL,Waterford,synthetic
+134239,Glenbrook Property DAC,Normal,1992-12-19,LTD - Private Company Limited by Shares,6820,PROP,Cavan,synthetic
+134462,Liffey Clinics Limited,Normal,2010-06-04,LTD - Private Company Limited by Shares,8621,HLTH,Cork,synthetic
+134980,Seaview Pharmacy Limited,Normal,1991-08-02,LTD - Private Company Limited by Shares,4719,RETL,Louth,synthetic
+138172,Midland Networks Limited,Normal,2016-03-06,LTD - Private Company Limited by Shares,6201,ICT,Louth,synthetic
+139269,Lismore Medical Limited,Normal,1994-04-12,LTD - Private Company Limited by Shares,8621,HLTH,Louth,synthetic
+142162,Corrib Developments Limited,Normal,1997-06-05,LTD - Private Company Limited by Shares,4120,CONS,Donegal,synthetic
+143032,Kilbrack Imports Limited,Normal,1995-05-27,LTD - Private Company Limited by Shares,4690,WHOL,Dublin,synthetic
+143564,Copperbeech Advisory Limited,Normal,2006-09-29,LTD - Private Company Limited by Shares,6920,PROF,Roscommon,synthetic
+144561,Knockmore Consulting Limited,Normal,2001-10-22,LTD - Private Company Limited by Shares,6920,PROF,Cork,synthetic
+145044,Stonebridge Distribution Limited,Normal,2004-03-16,LTD - Private Company Limited by Shares,4690,WHOL,Limerick,synthetic
+146290,Fernhill Healthcare Limited,Normal,2005-06-15,LTD - Private Company Limited by Shares,8621,HLTH,Longford,synthetic
+146335,Stonebridge Builders DAC,Normal,2009-07-11,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+146483,Castlepark Trading Limited,Normal,2013-09-17,LTD - Private Company Limited by Shares,4690,WHOL,Dublin,synthetic
+147072,Copperbeech Plastics Limited,Normal,2009-06-15,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+147235,Drumlin Investments Limited,Normal,1995-07-02,LTD - Private Company Limited by Shares,6820,PROP,Cavan,synthetic
+147854,Slaney Builders Limited,Normal,1997-05-05,LTD - Private Company Limited by Shares,4120,CONS,Wexford,synthetic
+148476,Ballyhale Groundworks Limited,Normal,2018-06-27,LTD - Private Company Limited by Shares,4120,CONS,Galway,synthetic
+148733,Dunmore Stores DAC,Normal,1991-08-28,LTD - Private Company Limited by Shares,4719,RETL,Limerick,synthetic
+149490,Drumlin Pharmacy Limited,Normal,2016-06-18,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+149680,Glenbrook Construction Limited,Normal,1999-12-10,LTD - Private Company Limited by Shares,4120,CONS,Tipperary,synthetic
+150165,Boyne Dental DAC,Normal,2017-01-24,LTD - Private Company Limited by Shares,8621,HLTH,Dublin,synthetic
+151160,Bramblehill Trading DAC,Normal,2006-12-30,LTD - Private Company Limited by Shares,4690,WHOL,Meath,synthetic
+152145,Riverside Outlets Limited,Normal,1998-04-18,LTD - Private Company Limited by Shares,4719,RETL,Carlow,synthetic
+152489,Cairn Engineering Limited,Normal,2004-04-28,LTD - Private Company Limited by Shares,2511,MANU,Kildare,synthetic
+154058,Inishfree Supplies Limited,Normal,1992-01-28,LTD - Private Company Limited by Shares,4690,WHOL,Offaly,synthetic
+154806,Atlantic Couriers DAC,Normal,2011-12-06,LTD - Private Company Limited by Shares,4941,TRAN,Westmeath,synthetic
+155193,Kilbrack Catering Limited,Normal,2000-10-15,LTD - Private Company Limited by Shares,5610,HOSP,Westmeath,synthetic
+155281,Castlepark Builders Limited,Normal,2009-07-12,LTD - Private Company Limited by Shares,4120,CONS,Cork,synthetic
+155898,Dunmore Stores Limited,Normal,1999-08-30,LTD - Private Company Limited by Shares,4719,RETL,Limerick,synthetic
+156102,Inishfree Inns DAC,Normal,1994-08-22,LTD - Private Company Limited by Shares,5610,HOSP,Dublin,synthetic
+156892,Abbeyview Fabrication DAC,Normal,2011-10-07,LTD - Private Company Limited by Shares,2511,MANU,Cork,synthetic
+157033,Ballyhale Wholesale DAC,Normal,2005-12-17,LTD - Private Company Limited by Shares,4690,WHOL,Louth,synthetic
+159383,Drumlin Hospitality Limited,Normal,1991-12-28,LTD - Private Company Limited by Shares,5610,HOSP,Kildare,synthetic
+159712,Abbeyview Supplies DAC,Normal,2017-05-08,LTD - Private Company Limited by Shares,4690,WHOL,Kildare,synthetic
+161646,Carraig Medical DAC,Normal,2005-01-03,LTD - Private Company Limited by Shares,8621,HLTH,Waterford,synthetic
+165124,Seaview Design DAC,Normal,2015-10-03,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+165342,Rathcool Home & Garden Limited,Normal,2010-08-12,LTD - Private Company Limited by Shares,4719,RETL,Tipperary,synthetic
+165970,Slaney Design DAC,Normal,2009-11-05,LTD - Private Company Limited by Shares,6920,PROF,Meath,synthetic
+165989,Greenane Consulting Limited,Normal,2011-07-18,LTD - Private Company Limited by Shares,6920,PROF,Limerick,synthetic
+168813,Westlink Pharmacy Limited,Normal,2015-08-25,LTD - Private Company Limited by Shares,4719,RETL,Wicklow,synthetic
+169589,Carraig Design DAC,Normal,1992-09-05,LTD - Private Company Limited by Shares,6920,PROF,Wicklow,synthetic
+169722,Northgate Design Limited,Normal,2010-09-08,LTD - Private Company Limited by Shares,6920,PROF,Wicklow,synthetic
+170163,Marlfield Transport Limited,Normal,2016-03-02,LTD - Private Company Limited by Shares,4941,TRAN,Westmeath,synthetic
+170686,Abbeyview Hospitality Limited,Normal,2001-06-17,LTD - Private Company Limited by Shares,5610,HOSP,Sligo,synthetic
+170824,Castlepark Hospitality Limited,Normal,2003-10-09,LTD - Private Company Limited by Shares,5610,HOSP,Donegal,synthetic
+172073,Larchfield Engineering Services DAC,Normal,2009-08-24,LTD - Private Company Limited by Shares,6920,PROF,Galway,synthetic
+172274,Lismore Clinics Limited,Normal,1991-03-18,LTD - Private Company Limited by Shares,8621,HLTH,Louth,synthetic
+173112,Ashgrove Outlets DAC,Normal,2008-09-23,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+173154,Fernhill Hotels Limited,Normal,2016-12-02,LTD - Private Company Limited by Shares,5610,HOSP,Dublin,synthetic
+173466,Castlepark Developments DAC,Normal,1997-01-17,LTD - Private Company Limited by Shares,4120,CONS,Cork,synthetic
+173873,Inishfree Outlets Limited,Normal,1995-08-14,LTD - Private Company Limited by Shares,4719,RETL,Tipperary,synthetic
+173908,Atlantic Design Limited,Normal,2011-07-18,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+175341,Ballyhale Pharmacy Limited,Normal,1999-03-23,LTD - Private Company Limited by Shares,4719,RETL,Wicklow,synthetic
+175449,Brackenridge Foods Limited,Normal,2005-06-08,LTD - Private Company Limited by Shares,2511,MANU,Limerick,synthetic
+177856,Oakfield Networks Limited,Normal,1997-01-15,LTD - Private Company Limited by Shares,6201,ICT,Meath,synthetic
+178316,Ashgrove Pharmacy Limited,Normal,2017-02-21,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+180452,Oakfield Design Limited,Normal,1991-05-07,LTD - Private Company Limited by Shares,6920,PROF,Clare,synthetic
+180469,Kilbrack Fabrication Limited,Normal,1994-07-30,LTD - Private Company Limited by Shares,2511,MANU,Limerick,synthetic
+181786,Ardmore Outlets DAC,Normal,2012-10-02,LTD - Private Company Limited by Shares,4719,RETL,Kerry,synthetic
+181822,Larchfield Construction Limited,Normal,1992-09-08,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+181828,Silverstrand Accountants DAC,Normal,2018-02-21,LTD - Private Company Limited by Shares,6920,PROF,Cork,synthetic
+182091,Dunmore Manufacturing DAC,Normal,2007-07-16,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+182120,Beacon Plastics Limited,Normal,1991-03-13,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+183242,Millstream Civil Engineering Limited,Normal,2001-06-28,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+183274,Clonmore Data Systems Limited,Normal,2007-12-03,LTD - Private Company Limited by Shares,6201,ICT,Dublin,synthetic
+183976,Inishfree Civil Engineering Limited,Normal,2017-07-27,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+186140,Stonebridge Accountants DAC,Normal,2010-10-23,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+186300,Knockmore Inns Limited,Normal,2000-06-10,LTD - Private Company Limited by Shares,5610,HOSP,Dublin,synthetic
+186570,Inishfree Stores Limited,Normal,2002-11-22,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+187333,Greenane Supplies Limited,Normal,2003-03-08,LTD - Private Company Limited by Shares,4690,WHOL,Dublin,synthetic
+187341,Liffey Catering Limited,Normal,2016-06-22,LTD - Private Company Limited by Shares,5610,HOSP,Tipperary,synthetic
+188332,Copperbeech Stores Limited,Normal,2001-12-22,LTD - Private Company Limited by Shares,4719,RETL,Meath,synthetic
+189719,Tullow Plastics Limited,Normal,1998-10-03,LTD - Private Company Limited by Shares,2511,MANU,Cork,synthetic
+190297,Lismore Plastics DAC,Normal,1997-03-01,LTD - Private Company Limited by Shares,2511,MANU,Westmeath,synthetic
+190349,Ballyhale Home & Garden Limited,Normal,2018-03-26,LTD - Private Company Limited by Shares,4719,RETL,Clare,synthetic
+191037,Slaney Manufacturing DAC,Normal,1995-06-06,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+193261,Hazelwood Stores Limited,Normal,1999-08-22,LTD - Private Company Limited by Shares,4719,RETL,Louth,synthetic
+193862,Larchfield Developments DAC,Normal,2011-07-27,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+193959,Copperbeech Hospitality DAC,Normal,2009-05-18,LTD - Private Company Limited by Shares,5610,HOSP,Donegal,synthetic
+195219,Lismore Engineering Services Limited,Normal,2012-07-29,LTD - Private Company Limited by Shares,6920,PROF,Wexford,synthetic
+196635,Stonebridge Civil Engineering Limited,Normal,2014-06-23,LTD - Private Company Limited by Shares,4120,CONS,Kerry,synthetic
+196990,Boyne Foods DAC,Normal,1997-11-18,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+198055,Kilbrack Engineering Services Limited,Normal,2016-09-11,LTD - Private Company Limited by Shares,6920,PROF,Galway,synthetic
+198213,Knockmore Stores Limited,Normal,1998-09-21,LTD - Private Company Limited by Shares,4719,RETL,Cork,synthetic
+199305,Boyne Engineering Services Limited,Normal,2014-10-09,LTD - Private Company Limited by Shares,6920,PROF,Galway,synthetic
+199752,Knockmore Foods DAC,Normal,2018-04-16,LTD - Private Company Limited by Shares,2511,MANU,Limerick,synthetic
+200018,Midland Couriers Limited,Normal,1997-07-18,LTD - Private Company Limited by Shares,4941,TRAN,Dublin,synthetic
+200845,Knockmore Developments Limited,Normal,2002-10-21,LTD - Private Company Limited by Shares,4120,CONS,Galway,synthetic
+201085,Inishfree Foods Limited,Normal,1992-03-21,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+201663,Carraig Stores Limited,Normal,1992-09-24,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+201747,Northgate Hotels Limited,Normal,2000-07-13,LTD - Private Company Limited by Shares,5610,HOSP,Sligo,synthetic
+202692,Ardmore Design Limited,Normal,2013-10-24,LTD - Private Company Limited by Shares,6920,PROF,Kildare,synthetic
+203491,Abbeyview Home & Garden Limited,Normal,2018-01-05,LTD - Private Company Limited by Shares,4719,RETL,Galway,synthetic
+203910,Boyne Care Services Limited,Normal,1991-09-05,LTD - Private Company Limited by Shares,8621,HLTH,Dublin,synthetic
+204105,Midland Accountants Limited,Normal,1995-08-12,LTD - Private Company Limited by Shares,6920,PROF,Clare,synthetic
+205776,Bramblehill Catering DAC,Normal,1998-01-22,LTD - Private Company Limited by Shares,5610,HOSP,Cork,synthetic
+206219,Marlfield Engineering Limited,Normal,2002-04-14,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+206568,Inishfree Hotels Limited,Normal,2004-03-10,LTD - Private Company Limited by Shares,5610,HOSP,Dublin,synthetic
+207330,Moyvalley Engineering Services Limited,Normal,1999-11-28,LTD - Private Company Limited by Shares,6920,PROF,Sligo,synthetic
+207388,Carraig Lettings Limited,Normal,2006-09-14,LTD - Private Company Limited by Shares,6820,PROP,Donegal,synthetic
+207721,Kilbrack Plastics Limited,Normal,2008-07-17,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+207725,Atlantic Retail Limited,Normal,2015-04-24,LTD - Private Company Limited by Shares,4719,RETL,Kilkenny,synthetic
+209130,Copperbeech Fabrication DAC,Normal,2017-10-30,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+209166,Harbour Groundworks Limited,Normal,2001-11-17,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+210414,Stonebridge Engineering Services Limited,Normal,1997-07-16,LTD - Private Company Limited by Shares,6920,PROF,Wicklow,synthetic
+211017,Clonmore Construction Limited,Normal,2011-02-13,LTD - Private Company Limited by Shares,4120,CONS,Donegal,synthetic
+211845,Westlink Plastics DAC,Normal,1997-06-01,LTD - Private Company Limited by Shares,2511,MANU,Wexford,synthetic
+213268,Larchfield Trading Limited,Normal,1997-05-16,LTD - Private Company Limited by Shares,4690,WHOL,Laois,synthetic
+215316,Millstream Design Limited,Normal,2012-11-14,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+215992,Liffey Lettings DAC,Normal,2008-10-13,LTD - Private Company Limited by Shares,6820,PROP,Galway,synthetic
+217480,Inishfree Distribution DAC,Normal,1996-06-17,LTD - Private Company Limited by Shares,4690,WHOL,Cork,synthetic
+217639,Midland Investments DAC,Normal,2008-12-05,LTD - Private Company Limited by Shares,6820,PROP,Kerry,synthetic
+217987,Carraig Outlets Limited,Normal,2011-01-02,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+218088,Cairn Trading Limited,Normal,2000-08-14,LTD - Private Company Limited by Shares,4690,WHOL,Cork,synthetic
+218857,Harbour Developments Limited,Normal,2002-11-17,LTD - Private Company Limited by Shares,4120,CONS,Kilkenny,synthetic
+218869,Tullow Plastics DAC,Normal,1990-03-24,LTD - Private Company Limited by Shares,2511,MANU,Kildare,synthetic
+219746,Cairn Construction Limited,Normal,1995-05-29,LTD - Private Company Limited by Shares,4120,CONS,Waterford,synthetic
+219913,Oakfield Healthcare DAC,Normal,2012-12-16,LTD - Private Company Limited by Shares,8621,HLTH,Dublin,synthetic
+220540,Inishfree Hospitality Limited,Normal,1995-07-01,LTD - Private Company Limited by Shares,5610,HOSP,Dublin,synthetic
+221568,Beacon Lettings Limited,Normal,2000-04-18,LTD - Private Company Limited by Shares,6820,PROP,Dublin,synthetic
+222002,Fernhill Fabrication Limited,Normal,1995-03-03,LTD - Private Company Limited by Shares,2511,MANU,Limerick,synthetic
+222934,Rathcool Stores Limited,Normal,1994-04-29,LTD - Private Company Limited by Shares,4719,RETL,Cork,synthetic
+223045,Clonmore Property DAC,Normal,1991-06-15,LTD - Private Company Limited by Shares,6820,PROP,Westmeath,synthetic
+223101,Seaview Freight Limited,Normal,2006-11-16,LTD - Private Company Limited by Shares,4941,TRAN,Wexford,synthetic
+223575,Atlantic Restaurants DAC,Normal,2006-05-05,LTD - Private Company Limited by Shares,5610,HOSP,Galway,synthetic
+223757,Castlepark Advisory DAC,Normal,2015-08-07,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+223771,Ashgrove Retail DAC,Normal,2012-11-16,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+225726,Drumlin Catering Limited,Normal,2003-04-27,LTD - Private Company Limited by Shares,5610,HOSP,Cork,synthetic
+226797,Marlfield Care Services Limited,Normal,2004-11-14,LTD - Private Company Limited by Shares,8621,HLTH,Waterford,synthetic
+227858,Greenane Investments Limited,Normal,2005-01-03,LTD - Private Company Limited by Shares,6820,PROP,Wicklow,synthetic
+228401,Dunmore Trading Limited,Normal,1998-05-01,LTD - Private Company Limited by Shares,4690,WHOL,Donegal,synthetic
+228682,Lismore Groundworks Limited,Normal,1991-04-13,LTD - Private Company Limited by Shares,4120,CONS,Galway,synthetic
+228715,Tullow Civil Engineering Limited,Normal,1994-09-13,LTD - Private Company Limited by Shares,4120,CONS,Cork,synthetic
+229772,Clonmore Developments Limited,Normal,2013-07-30,LTD - Private Company Limited by Shares,4120,CONS,Donegal,synthetic
+232363,Moyvalley Stores Limited,Normal,1999-08-17,LTD - Private Company Limited by Shares,4719,RETL,Louth,synthetic
+232469,Ashgrove Foods Limited,Normal,2000-10-17,LTD - Private Company Limited by Shares,2511,MANU,Galway,synthetic
+232493,Castlepark Haulage Limited,Normal,2002-03-24,LTD - Private Company Limited by Shares,4941,TRAN,Dublin,synthetic
+233699,Riverside Inns Limited,Normal,1990-02-02,LTD - Private Company Limited by Shares,5610,HOSP,Dublin,synthetic
+235804,Cairn Manufacturing DAC,Normal,2017-07-01,LTD - Private Company Limited by Shares,2511,MANU,Limerick,synthetic
+235864,Seaview Advisory Limited,Normal,1998-12-18,LTD - Private Company Limited by Shares,6920,PROF,Kildare,synthetic
+237747,Corrib Distribution Limited,Normal,2014-04-09,LTD - Private Company Limited by Shares,4690,WHOL,Waterford,synthetic
+238187,Westlink Software Limited,Normal,2004-05-12,LTD - Private Company Limited by Shares,6201,ICT,Limerick,synthetic
+238632,Tullow Networks DAC,Normal,1995-07-13,LTD - Private Company Limited by Shares,6201,ICT,Mayo,synthetic
+239007,Corrib Hospitality DAC,Normal,1991-01-08,LTD - Private Company Limited by Shares,5610,HOSP,Clare,synthetic
+239384,Larchfield Couriers DAC,Normal,2001-06-28,LTD - Private Company Limited by Shares,4941,TRAN,Galway,synthetic
+239712,Corrib Hospitality Limited,Normal,2000-12-02,LTD - Private Company Limited by Shares,5610,HOSP,Laois,synthetic
+239765,Beacon Consulting DAC,Normal,1995-09-11,LTD - Private Company Limited by Shares,6920,PROF,Louth,synthetic
+240008,Midland Engineering Services Limited,Normal,2003-05-01,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+241440,Carraig Groundworks Limited,Normal,1995-10-20,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+241817,Clonmore Retail Limited,Normal,2002-08-12,LTD - Private Company Limited by Shares,4719,RETL,Kerry,synthetic
+241870,Midland Restaurants Limited,Normal,2017-01-08,LTD - Private Company Limited by Shares,5610,HOSP,Galway,synthetic
+242044,Inishfree Retail Limited,Normal,1995-11-07,LTD - Private Company Limited by Shares,4719,RETL,Limerick,synthetic
+243039,Copperbeech Retail Limited,Normal,1994-05-14,LTD - Private Company Limited by Shares,4719,RETL,Cork,synthetic
+243649,Moyvalley Estates Limited,Normal,1990-03-20,LTD - Private Company Limited by Shares,6820,PROP,Wicklow,synthetic
+244462,Brackenridge Pharmacy Limited,Normal,2003-09-03,LTD - Private Company Limited by Shares,4719,RETL,Cork,synthetic
+244538,Atlantic Wholesale Limited,Normal,1990-01-17,LTD - Private Company Limited by Shares,4690,WHOL,Kerry,synthetic
+244984,Liffey Consulting DAC,Normal,1992-12-03,LTD - Private Company Limited by Shares,6920,PROF,Tipperary,synthetic
+245727,Seaview Digital Limited,Normal,2010-06-20,LTD - Private Company Limited by Shares,6201,ICT,Limerick,synthetic
+246174,Rathcool Restaurants Limited,Normal,1997-07-29,LTD - Private Company Limited by Shares,5610,HOSP,Dublin,synthetic
+248348,Clonmore Transport Limited,Normal,2015-06-20,LTD - Private Company Limited by Shares,4941,TRAN,Cavan,synthetic
+248757,Dunmore Consulting Limited,Normal,1990-09-20,LTD - Private Company Limited by Shares,6920,PROF,Leitrim,synthetic
+248880,Brackenridge Retail Limited,Normal,1993-09-22,LTD - Private Company Limited by Shares,4719,RETL,Wexford,synthetic
+249178,Marlfield Investments Limited,Normal,1997-05-17,LTD - Private Company Limited by Shares,6820,PROP,Dublin,synthetic
+249354,Fernhill Advisory Limited,Normal,1993-06-21,LTD - Private Company Limited by Shares,6920,PROF,Westmeath,synthetic
+250581,Fernhill Engineering Limited,Normal,1993-07-12,LTD - Private Company Limited by Shares,2511,MANU,Kildare,synthetic
+250925,Corrib Couriers DAC,Normal,1995-05-02,LTD - Private Company Limited by Shares,4941,TRAN,Dublin,synthetic
+253882,Oakfield Stores Limited,Normal,1993-12-25,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+254406,Northgate Pharmacy DAC,Normal,1990-11-30,LTD - Private Company Limited by Shares,4719,RETL,Meath,synthetic
+254540,Tullow Wholesale Limited,Normal,2012-04-12,LTD - Private Company Limited by Shares,4690,WHOL,Dublin,synthetic
+254988,Brackenridge Imports Limited,Normal,1991-12-09,LTD - Private Company Limited by Shares,4690,WHOL,Dublin,synthetic
+255243,Liffey Wholesale Limited,Normal,2017-12-02,LTD - Private Company Limited by Shares,4690,WHOL,Limerick,synthetic
+255284,Slaney Outlets Limited,Normal,2001-05-31,LTD - Private Company Limited by Shares,4719,RETL,Galway,synthetic
+255327,Seaview Hotels Limited,Normal,2000-10-30,LTD - Private Company Limited by Shares,5610,HOSP,Galway,synthetic
+255765,Knockmore Engineering Services Limited,Normal,2011-08-25,LTD - Private Company Limited by Shares,6920,PROF,Wicklow,synthetic
+255999,Midland Groundworks DAC,Normal,1991-05-26,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+256137,Hazelwood Home & Garden DAC,Normal,2018-02-01,LTD - Private Company Limited by Shares,4719,RETL,Kildare,synthetic
+256159,Dunmore Data Systems Limited,Normal,2007-11-12,LTD - Private Company Limited by Shares,6201,ICT,Meath,synthetic
+256547,Ardmore Haulage Limited,Normal,1991-12-10,LTD - Private Company Limited by Shares,4941,TRAN,Galway,synthetic
+256803,Tullow Investments Limited,Normal,2003-12-06,LTD - Private Company Limited by Shares,6820,PROP,Mayo,synthetic
+257865,Ardmore Hotels Limited,Normal,2004-11-09,LTD - Private Company Limited by Shares,5610,HOSP,Kerry,synthetic
+258190,Glenbrook Civil Engineering Limited,Normal,2011-05-28,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+259214,Seaview Hospitality Limited,Normal,2014-02-17,LTD - Private Company Limited by Shares,5610,HOSP,Kilkenny,synthetic
+260001,Westlink Technologies Limited,Normal,1990-12-22,LTD - Private Company Limited by Shares,6201,ICT,Dublin,synthetic
+260005,Millstream Stores Limited,Normal,2015-07-08,LTD - Private Company Limited by Shares,4719,RETL,Cork,synthetic
+261342,Ardmore Plastics Limited,Normal,1995-04-11,LTD - Private Company Limited by Shares,2511,MANU,Kerry,synthetic
+261722,Rathcool Fabrication Limited,Normal,2013-07-23,LTD - Private Company Limited by Shares,2511,MANU,Louth,synthetic
+262253,Stonebridge Manufacturing Limited,Normal,2011-10-16,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+263272,Fernhill Pharmacy Limited,Normal,1994-01-28,LTD - Private Company Limited by Shares,4719,RETL,Cavan,synthetic
+263910,Bramblehill Imports Limited,Normal,1994-04-10,LTD - Private Company Limited by Shares,4690,WHOL,Dublin,synthetic
+265110,Tullow Construction Limited,Normal,1997-06-27,LTD - Private Company Limited by Shares,4120,CONS,Kerry,synthetic
+265210,Cairn Advisory DAC,Normal,1999-06-12,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+266342,Boyne Developments Limited,Normal,2012-10-05,LTD - Private Company Limited by Shares,4120,CONS,Cavan,synthetic
+267693,Riverside Home & Garden Limited,Normal,2007-03-02,LTD - Private Company Limited by Shares,4719,RETL,Offaly,synthetic
+269419,Tullow Medical Limited,Normal,2001-11-26,LTD - Private Company Limited by Shares,8621,HLTH,Clare,synthetic
+270399,Castlepark Restaurants Limited,Normal,2006-01-25,LTD - Private Company Limited by Shares,5610,HOSP,Longford,synthetic
+270468,Liffey Plastics Limited,Normal,2000-10-07,LTD - Private Company Limited by Shares,2511,MANU,Wicklow,synthetic
+271074,Brackenridge Advisory Limited,Normal,1995-01-19,LTD - Private Company Limited by Shares,6920,PROF,Meath,synthetic
+271399,Hazelwood Fabrication DAC,Normal,2004-11-16,LTD - Private Company Limited by Shares,2511,MANU,Wicklow,synthetic
+273180,Millstream Care Services Limited,Normal,2007-06-14,LTD - Private Company Limited by Shares,8621,HLTH,Dublin,synthetic
+274035,Castlepark Wholesale Limited,Normal,2017-07-15,LTD - Private Company Limited by Shares,4690,WHOL,Dublin,synthetic
+274806,Knockmore Construction DAC,Normal,2000-01-11,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+276381,Rathcool Developments Limited,Normal,1996-06-13,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+278933,Clonmore Inns Limited,Normal,2007-07-04,LTD - Private Company Limited by Shares,5610,HOSP,Cork,synthetic
+279806,Clonmore Design Limited,Normal,2009-06-06,LTD - Private Company Limited by Shares,6920,PROF,Galway,synthetic
+280026,Westlink Distribution Limited,Normal,2016-07-21,LTD - Private Company Limited by Shares,4690,WHOL,Meath,synthetic
+280034,Midland Outlets Limited,Normal,1994-06-03,LTD - Private Company Limited by Shares,4719,RETL,Kerry,synthetic
+280038,Hazelwood Software Limited,Normal,2015-05-04,LTD - Private Company Limited by Shares,6201,ICT,Cork,synthetic
+280553,Boyne Restaurants DAC,Normal,1993-02-27,LTD - Private Company Limited by Shares,5610,HOSP,Sligo,synthetic
+280850,Cairn Consulting Limited,Normal,2013-06-29,LTD - Private Company Limited by Shares,6920,PROF,Cork,synthetic
+280970,Ashgrove Transport DAC,Normal,1993-01-08,LTD - Private Company Limited by Shares,4941,TRAN,Galway,synthetic
+281261,Carraig Fabrication Limited,Normal,1994-09-24,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+281262,Bramblehill Consulting Limited,Normal,2010-10-14,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+281417,Cairn Digital Limited,Normal,1990-12-08,LTD - Private Company Limited by Shares,6201,ICT,Dublin,synthetic
+281909,Inishfree Construction Limited,Normal,1993-07-03,LTD - Private Company Limited by Shares,4120,CONS,Meath,synthetic
+282940,Midland Healthcare Limited,Normal,2005-03-12,LTD - Private Company Limited by Shares,8621,HLTH,Meath,synthetic
+283686,Boyne Dental Limited,Normal,2006-11-04,LTD - Private Company Limited by Shares,8621,HLTH,Dublin,synthetic
+284738,Atlantic Home & Garden DAC,Normal,2012-08-12,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+285068,Seaview Supplies Limited,Normal,1998-10-07,LTD - Private Company Limited by Shares,4690,WHOL,Limerick,synthetic
+285533,Glenbrook Accountants DAC,Normal,2008-08-17,LTD - Private Company Limited by Shares,6920,PROF,Cork,synthetic
+286816,Cairn Developments Limited,Normal,2003-12-28,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+287120,Hazelwood Distribution Limited,Normal,2014-04-18,LTD - Private Company Limited by Shares,4690,WHOL,Dublin,synthetic
+287182,Oakfield Outlets DAC,Normal,2006-01-16,LTD - Private Company Limited by Shares,4719,RETL,Clare,synthetic
+287686,Corrib Stores Limited,Normal,1994-11-08,LTD - Private Company Limited by Shares,4719,RETL,Clare,synthetic
+288353,Larchfield Investments Limited,Normal,2018-05-01,LTD - Private Company Limited by Shares,6820,PROP,Cork,synthetic
+288660,Knockmore Trading Limited,Normal,1991-08-09,LTD - Private Company Limited by Shares,4690,WHOL,Carlow,synthetic
+288866,Beacon Holdings Limited,Normal,2000-02-14,LTD - Private Company Limited by Shares,6820,PROP,Tipperary,synthetic
+289147,Ashgrove Hospitality Limited,Normal,1995-10-08,LTD - Private Company Limited by Shares,5610,HOSP,Dublin,synthetic
+289625,Greenane Wholesale Limited,Normal,1998-04-05,LTD - Private Company Limited by Shares,4690,WHOL,Waterford,synthetic
+290137,Millstream Holdings DAC,Normal,2003-02-11,LTD - Private Company Limited by Shares,6820,PROP,Dublin,synthetic
+290639,Knockmore Home & Garden Limited,Normal,2013-06-29,LTD - Private Company Limited by Shares,4719,RETL,Cork,synthetic
+291117,Beacon Developments Limited,Normal,1992-10-15,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+292880,Midland Hotels Limited,Normal,2014-10-06,LTD - Private Company Limited by Shares,5610,HOSP,Dublin,synthetic
+294851,Inishfree Catering DAC,Normal,2009-09-18,LTD - Private Company Limited by Shares,5610,HOSP,Leitrim,synthetic
+295383,Ballyhale Outlets Limited,Normal,1993-07-13,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+295904,Tullow Inns DAC,Normal,2004-10-19,LTD - Private Company Limited by Shares,5610,HOSP,Cork,synthetic
+296850,Seaview Trading Limited,Normal,2011-01-05,LTD - Private Company Limited by Shares,4690,WHOL,Dublin,synthetic
+297182,Ballyhale Data Systems Limited,Normal,1992-10-19,LTD - Private Company Limited by Shares,6201,ICT,Dublin,synthetic
+297584,Clonmore Restaurants Limited,Normal,1994-12-22,LTD - Private Company Limited by Shares,5610,HOSP,Wexford,synthetic
+298021,Harbour Technologies Limited,Normal,2017-12-14,LTD - Private Company Limited by Shares,6201,ICT,Galway,synthetic
+298942,Liffey Outlets Limited,Normal,2014-02-25,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+299874,Ballyhale Groundworks DAC,Normal,1994-05-09,LTD - Private Company Limited by Shares,4120,CONS,Louth,synthetic
+300113,Bramblehill Stores Limited,Normal,2008-08-14,LTD - Private Company Limited by Shares,4719,RETL,Donegal,synthetic
+300272,Copperbeech Catering Limited,Normal,2010-11-30,LTD - Private Company Limited by Shares,5610,HOSP,Kildare,synthetic
+301020,Liffey Stores Limited,Normal,2012-12-21,LTD - Private Company Limited by Shares,4719,RETL,Mayo,synthetic
+302178,Silverstrand Couriers Limited,Normal,1995-10-05,LTD - Private Company Limited by Shares,4941,TRAN,Cork,synthetic
+302865,Kilbrack Couriers DAC,Normal,2014-11-16,LTD - Private Company Limited by Shares,4941,TRAN,Dublin,synthetic
+303116,Larchfield Estates Limited,Normal,2004-03-15,LTD - Private Company Limited by Shares,6820,PROP,Cork,synthetic
+303303,Tullow Lettings DAC,Normal,2004-01-16,LTD - Private Company Limited by Shares,6820,PROP,Limerick,synthetic
+303654,Dunmore Property DAC,Normal,1994-03-19,LTD - Private Company Limited by Shares,6820,PROP,Galway,synthetic
+304062,Abbeyview Networks Limited,Normal,1996-09-08,LTD - Private Company Limited by Shares,6201,ICT,Monaghan,synthetic
+304488,Stonebridge Retail DAC,Normal,2007-05-06,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+306867,Lismore Groundworks DAC,Normal,2012-05-11,LTD - Private Company Limited by Shares,4120,CONS,Cork,synthetic
+307448,Larchfield Design DAC,Normal,1995-03-12,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+308425,Dunmore Imports Limited,Normal,1991-12-21,LTD - Private Company Limited by Shares,4690,WHOL,Limerick,synthetic
+308780,Northgate Plastics Limited,Normal,2014-11-11,LTD - Private Company Limited by Shares,2511,MANU,Cork,synthetic
+308799,Corrib Engineering Services DAC,Normal,2014-09-27,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+309109,Copperbeech Accountants Limited,Normal,2005-10-23,LTD - Private Company Limited by Shares,6920,PROF,Galway,synthetic
+310444,Midland Consulting Limited,Normal,1993-08-10,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+310981,Hazelwood Manufacturing Limited,Normal,1993-09-24,LTD - Private Company Limited by Shares,2511,MANU,Kerry,synthetic
+311917,Westlink Hospitality DAC,Normal,2004-05-24,LTD - Private Company Limited by Shares,5610,HOSP,Cork,synthetic
+312261,Ardmore Foods Limited,Normal,1992-07-02,LTD - Private Company Limited by Shares,2511,MANU,Kildare,synthetic
+312716,Boyne Trading DAC,Normal,2016-05-26,LTD - Private Company Limited by Shares,4690,WHOL,Dublin,synthetic
+312918,Northgate Software Limited,Normal,2005-09-15,LTD - Private Company Limited by Shares,6201,ICT,Dublin,synthetic
+313124,Moyvalley Software DAC,Normal,1990-06-25,LTD - Private Company Limited by Shares,6201,ICT,Clare,synthetic
+315006,Glenbrook Catering Limited,Normal,2018-02-26,LTD - Private Company Limited by Shares,5610,HOSP,Kilkenny,synthetic
+315691,Castlepark Groundworks Limited,Normal,2003-11-29,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+315826,Ashgrove Consulting Limited,Normal,2011-07-22,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+317302,Silverstrand Consulting Limited,Normal,1991-05-18,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+317615,Ardmore Supplies Limited,Normal,1997-01-27,LTD - Private Company Limited by Shares,4690,WHOL,Kerry,synthetic
+318272,Tullow Technologies Limited,Normal,1999-11-04,LTD - Private Company Limited by Shares,6201,ICT,Wicklow,synthetic
+318611,Lismore Estates Limited,Normal,2005-02-14,LTD - Private Company Limited by Shares,6820,PROP,Donegal,synthetic
+319887,Hazelwood Home & Garden Limited,Normal,2014-05-17,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+320369,Greenane Engineering DAC,Normal,1991-09-08,LTD - Private Company Limited by Shares,2511,MANU,Kildare,synthetic
+322089,Millstream Engineering Limited,Normal,1993-11-26,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+323377,Northgate Pharmacy Limited,Normal,1999-08-30,LTD - Private Company Limited by Shares,4719,RETL,Meath,synthetic
+324061,Fernhill Software DAC,Normal,2000-11-16,LTD - Private Company Limited by Shares,6201,ICT,Meath,synthetic
+324507,Castlepark Wholesale DAC,Normal,2000-01-08,LTD - Private Company Limited by Shares,4690,WHOL,Dublin,synthetic
+324515,Larchfield Lettings Limited,Normal,1997-03-21,LTD - Private Company Limited by Shares,6820,PROP,Meath,synthetic
+325592,Ashgrove Accountants Limited,Normal,2007-02-19,LTD - Private Company Limited by Shares,6920,PROF,Galway,synthetic
+325839,Slaney Consulting Limited,Normal,2001-01-22,LTD - Private Company Limited by Shares,6920,PROF,Meath,synthetic
+326314,Silverstrand Dental Limited,Normal,2017-03-24,LTD - Private Company Limited by Shares,8621,HLTH,Clare,synthetic
+326484,Castlepark Consulting Limited,Normal,2006-12-17,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+327466,Seaview Plastics Limited,Normal,2003-09-26,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+327506,Ashgrove Trading Limited,Normal,1991-04-23,LTD - Private Company Limited by Shares,4690,WHOL,Galway,synthetic
+328398,Hazelwood Imports DAC,Normal,1990-04-24,LTD - Private Company Limited by Shares,4690,WHOL,Wexford,synthetic
+328468,Riverside Restaurants Limited,Normal,2009-11-24,LTD - Private Company Limited by Shares,5610,HOSP,Limerick,synthetic
+328543,Stonebridge Engineering Limited,Normal,1993-04-27,LTD - Private Company Limited by Shares,2511,MANU,Offaly,synthetic
+329101,Drumlin Hospitality DAC,Normal,2011-07-02,LTD - Private Company Limited by Shares,5610,HOSP,Cork,synthetic
+329493,Westlink Inns DAC,Normal,2014-11-06,LTD - Private Company Limited by Shares,5610,HOSP,Clare,synthetic
+330599,Greenane Digital Limited,Normal,2008-06-22,LTD - Private Company Limited by Shares,6201,ICT,Donegal,synthetic
+331161,Abbeyview Supplies Limited,Normal,2015-12-25,LTD - Private Company Limited by Shares,4690,WHOL,Mayo,synthetic
+333502,Bramblehill Pharmacy Limited,Normal,1995-06-02,LTD - Private Company Limited by Shares,4719,RETL,Kerry,synthetic
+334438,Liffey Estates Limited,Normal,2018-02-04,LTD - Private Company Limited by Shares,6820,PROP,Dublin,synthetic
+335774,Hazelwood Healthcare Limited,Normal,1995-05-24,LTD - Private Company Limited by Shares,8621,HLTH,Kildare,synthetic
+336187,Fernhill Inns DAC,Normal,2002-06-05,LTD - Private Company Limited by Shares,5610,HOSP,Cork,synthetic
+336391,Clonmore Dental DAC,Normal,1991-09-09,LTD - Private Company Limited by Shares,8621,HLTH,Monaghan,synthetic
+336850,Atlantic Freight Limited,Normal,1990-08-02,LTD - Private Company Limited by Shares,4941,TRAN,Mayo,synthetic
+338150,Castlepark Inns Limited,Normal,2000-01-22,LTD - Private Company Limited by Shares,5610,HOSP,Wicklow,synthetic
+340180,Glenbrook Networks Limited,Normal,2000-12-30,LTD - Private Company Limited by Shares,6201,ICT,Galway,synthetic
+340253,Larchfield Civil Engineering Limited,Normal,1997-10-29,LTD - Private Company Limited by Shares,4120,CONS,Meath,synthetic
+340929,Harbour Pharmacy DAC,Normal,1991-06-25,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+340958,Ashgrove Technologies DAC,Normal,1992-04-15,LTD - Private Company Limited by Shares,6201,ICT,Kerry,synthetic
+341272,Dunmore Design Limited,Normal,1990-03-03,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+341416,Larchfield Dental Limited,Normal,2015-09-06,LTD - Private Company Limited by Shares,8621,HLTH,Donegal,synthetic
+342063,Clonmore Logistics Limited,Normal,2007-01-13,LTD - Private Company Limited by Shares,4941,TRAN,Dublin,synthetic
+342400,Silverstrand Wholesale Limited,Normal,1990-09-05,LTD - Private Company Limited by Shares,4690,WHOL,Waterford,synthetic
+343406,Clonmore Pharmacy Limited,Normal,2010-09-05,LTD - Private Company Limited by Shares,4719,RETL,Kilkenny,synthetic
+344732,Westlink Logistics Limited,Normal,2008-07-23,LTD - Private Company Limited by Shares,4941,TRAN,Wicklow,synthetic
+344886,Carraig Outlets DAC,Normal,1995-06-27,LTD - Private Company Limited by Shares,4719,RETL,Meath,synthetic
+345226,Castlepark Clinics Limited,Normal,1992-08-23,LTD - Private Company Limited by Shares,8621,HLTH,Galway,synthetic
+346474,Copperbeech Engineering Services DAC,Normal,2002-01-26,LTD - Private Company Limited by Shares,6920,PROF,Longford,synthetic
+347581,Cairn Software DAC,Normal,2008-01-08,LTD - Private Company Limited by Shares,6201,ICT,Dublin,synthetic
+347862,Rathcool Distribution Limited,Normal,1995-08-24,LTD - Private Company Limited by Shares,4690,WHOL,Cork,synthetic
+350007,Midland Inns Limited,Normal,2012-04-21,LTD - Private Company Limited by Shares,5610,HOSP,Kildare,synthetic
+350798,Castlepark Freight Limited,Normal,1997-12-17,LTD - Private Company Limited by Shares,4941,TRAN,Dublin,synthetic
+351397,Moyvalley Groundworks DAC,Normal,2009-09-17,LTD - Private Company Limited by Shares,4120,CONS,Wicklow,synthetic
+352482,Corrib Dental DAC,Normal,2017-05-18,LTD - Private Company Limited by Shares,8621,HLTH,Galway,synthetic
+353063,Drumlin Design Limited,Normal,1992-10-05,LTD - Private Company Limited by Shares,6920,PROF,Meath,synthetic
+353768,Lismore Accountants Limited,Normal,2017-08-19,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+354482,Riverside Consulting Limited,Normal,1995-04-25,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+355788,Silverstrand Imports Limited,Normal,2002-01-02,LTD - Private Company Limited by Shares,4690,WHOL,Wexford,synthetic
+358411,Stonebridge Home & Garden DAC,Normal,2005-09-26,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+360713,Ashgrove Advisory Limited,Normal,1998-12-17,LTD - Private Company Limited by Shares,6920,PROF,Cork,synthetic
+361748,Greenane Construction DAC,Normal,2016-12-04,LTD - Private Company Limited by Shares,4120,CONS,Wexford,synthetic
+362074,Carraig Engineering Services Limited,Normal,2002-02-20,LTD - Private Company Limited by Shares,6920,PROF,Donegal,synthetic
+362083,Hazelwood Developments Limited,Normal,1992-12-24,LTD - Private Company Limited by Shares,4120,CONS,Wicklow,synthetic
+362192,Harbour Care Services Limited,Normal,1991-06-23,LTD - Private Company Limited by Shares,8621,HLTH,Kildare,synthetic
+362513,Drumlin Stores DAC,Normal,2012-04-21,LTD - Private Company Limited by Shares,4719,RETL,Tipperary,synthetic
+362959,Seaview Imports DAC,Normal,2014-03-27,LTD - Private Company Limited by Shares,4690,WHOL,Wicklow,synthetic
+363858,Liffey Design Limited,Normal,2010-07-23,LTD - Private Company Limited by Shares,6920,PROF,Wexford,synthetic
+364031,Ballyhale Lettings Limited,Normal,1993-04-13,LTD - Private Company Limited by Shares,6820,PROP,Dublin,synthetic
+365426,Rathcool Foods Limited,Normal,1990-12-06,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+365796,Clonmore Supplies Limited,Normal,2013-04-25,LTD - Private Company Limited by Shares,4690,WHOL,Clare,synthetic
+366182,Seaview Stores DAC,Normal,2016-11-07,LTD - Private Company Limited by Shares,4719,RETL,Sligo,synthetic
+367399,Glenbrook Engineering Limited,Normal,1991-09-04,LTD - Private Company Limited by Shares,2511,MANU,Laois,synthetic
+367683,Bramblehill Digital Limited,Normal,2002-02-11,LTD - Private Company Limited by Shares,6201,ICT,Kildare,synthetic
+367914,Tullow Networks Limited,Normal,2010-09-08,LTD - Private Company Limited by Shares,6201,ICT,Cork,synthetic
+368722,Moyvalley Medical Limited,Normal,1992-11-19,LTD - Private Company Limited by Shares,8621,HLTH,Dublin,synthetic
+368965,Riverside Clinics Limited,Normal,2017-10-01,LTD - Private Company Limited by Shares,8621,HLTH,Galway,synthetic
+369485,Slaney Foods DAC,Normal,1990-02-01,LTD - Private Company Limited by Shares,2511,MANU,Cork,synthetic
+369656,Liffey Engineering Services Limited,Normal,2001-03-11,LTD - Private Company Limited by Shares,6920,PROF,Donegal,synthetic
+369727,Carraig Plastics Limited,Normal,2002-12-16,LTD - Private Company Limited by Shares,2511,MANU,Wicklow,synthetic
+370535,Northgate Healthcare DAC,Normal,1999-08-01,LTD - Private Company Limited by Shares,8621,HLTH,Dublin,synthetic
+370790,Knockmore Investments Limited,Normal,2011-10-22,LTD - Private Company Limited by Shares,6820,PROP,Meath,synthetic
+371425,Northgate Investments Limited,Normal,1999-01-08,LTD - Private Company Limited by Shares,6820,PROP,Meath,synthetic
+371439,Inishfree Manufacturing Limited,Normal,1999-01-18,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+372779,Larchfield Distribution DAC,Normal,2000-06-12,LTD - Private Company Limited by Shares,4690,WHOL,Dublin,synthetic
+372851,Millstream Accountants DAC,Normal,1994-01-18,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+373228,Slaney Construction Limited,Normal,2006-11-07,LTD - Private Company Limited by Shares,4120,CONS,Kildare,synthetic
+373431,Inishfree Healthcare Limited,Normal,2006-10-07,LTD - Private Company Limited by Shares,8621,HLTH,Dublin,synthetic
+373917,Marlfield Software DAC,Normal,2013-06-23,LTD - Private Company Limited by Shares,6201,ICT,Dublin,synthetic
+374895,Riverside Wholesale Limited,Normal,2010-02-20,LTD - Private Company Limited by Shares,4690,WHOL,Dublin,synthetic
+376009,Corrib Haulage DAC,Normal,1998-05-27,LTD - Private Company Limited by Shares,4941,TRAN,Limerick,synthetic
+376201,Riverside Builders Limited,Normal,1997-09-06,LTD - Private Company Limited by Shares,4120,CONS,Meath,synthetic
+376788,Liffey Networks Limited,Normal,2005-01-13,LTD - Private Company Limited by Shares,6201,ICT,Dublin,synthetic
+377489,Slaney Engineering Limited,Normal,1990-05-24,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+377771,Fernhill Freight Limited,Normal,2003-05-07,LTD - Private Company Limited by Shares,4941,TRAN,Westmeath,synthetic
+377857,Greenane Engineering Limited,Normal,1999-05-05,LTD - Private Company Limited by Shares,2511,MANU,Kildare,synthetic
+379395,Dunmore Construction Limited,Normal,2002-12-22,LTD - Private Company Limited by Shares,4120,CONS,Cork,synthetic
+380283,Clonmore Civil Engineering Limited,Normal,2004-04-18,LTD - Private Company Limited by Shares,4120,CONS,Roscommon,synthetic
+380503,Midland Groundworks Limited,Normal,2012-10-27,LTD - Private Company Limited by Shares,4120,CONS,Meath,synthetic
+380597,Marlfield Restaurants DAC,Normal,2011-11-07,LTD - Private Company Limited by Shares,5610,HOSP,Westmeath,synthetic
+382304,Dunmore Plastics DAC,Normal,2004-09-04,LTD - Private Company Limited by Shares,2511,MANU,Meath,synthetic
+382484,Northgate Construction Limited,Normal,2010-03-15,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+383558,Ballyhale Transport Limited,Normal,1991-04-13,LTD - Private Company Limited by Shares,4941,TRAN,Limerick,synthetic
+384140,Moyvalley Advisory Limited,Normal,1992-07-14,LTD - Private Company Limited by Shares,6920,PROF,Kerry,synthetic
+384155,Westlink Groundworks Limited,Normal,2016-06-23,LTD - Private Company Limited by Shares,4120,CONS,Wicklow,synthetic
+384330,Northgate Manufacturing DAC,Normal,1996-04-26,LTD - Private Company Limited by Shares,2511,MANU,Cork,synthetic
+384698,Riverside Networks DAC,Normal,1997-07-27,LTD - Private Company Limited by Shares,6201,ICT,Dublin,synthetic
+385370,Millstream Imports DAC,Normal,2011-06-05,LTD - Private Company Limited by Shares,4690,WHOL,Dublin,synthetic
+386276,Moyvalley Consulting Limited,Normal,1999-12-06,LTD - Private Company Limited by Shares,6920,PROF,Galway,synthetic
+386638,Rathcool Accountants Limited,Normal,2005-10-27,LTD - Private Company Limited by Shares,6920,PROF,Meath,synthetic
+387430,Riverside Hospitality Limited,Normal,2014-08-15,LTD - Private Company Limited by Shares,5610,HOSP,Dublin,synthetic
+387902,Westlink Wholesale Limited,Normal,1993-03-09,LTD - Private Company Limited by Shares,4690,WHOL,Dublin,synthetic
+388218,Liffey Developments Limited,Normal,1990-05-27,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+388295,Corrib Fabrication Limited,Normal,1998-05-05,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+388834,Beacon Builders Limited,Normal,2008-08-28,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+389289,Drumlin Inns DAC,Normal,2018-03-30,LTD - Private Company Limited by Shares,5610,HOSP,Dublin,synthetic
+389419,Ardmore Advisory Limited,Normal,2008-06-26,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+389421,Kilbrack Accountants Limited,Normal,2017-11-13,LTD - Private Company Limited by Shares,6920,PROF,Westmeath,synthetic
+389512,Boyne Manufacturing Limited,Normal,2014-02-07,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+390145,Kilbrack Consulting Limited,Normal,1999-07-24,LTD - Private Company Limited by Shares,6920,PROF,Wexford,synthetic
+391207,Ardmore Distribution Limited,Normal,2009-09-16,LTD - Private Company Limited by Shares,4690,WHOL,Cork,synthetic
+392422,Rathcool Imports DAC,Normal,2015-01-22,LTD - Private Company Limited by Shares,4690,WHOL,Dublin,synthetic
+392467,Atlantic Holdings Limited,Normal,2002-03-25,LTD - Private Company Limited by Shares,6820,PROP,Cork,synthetic
+393166,Bramblehill Freight Limited,Normal,2003-07-14,LTD - Private Company Limited by Shares,4941,TRAN,Dublin,synthetic
+394044,Rathcool Wholesale DAC,Normal,2005-04-11,LTD - Private Company Limited by Shares,4690,WHOL,Dublin,synthetic
+394563,Rathcool Outlets Limited,Normal,1992-02-04,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+394691,Dunmore Networks Limited,Normal,1997-09-18,LTD - Private Company Limited by Shares,6201,ICT,Wicklow,synthetic
+394701,Boyne Medical Limited,Normal,2001-03-05,LTD - Private Company Limited by Shares,8621,HLTH,Cork,synthetic
+394786,Larchfield Couriers Limited,Normal,2014-10-09,LTD - Private Company Limited by Shares,4941,TRAN,Cork,synthetic
+394972,Greenane Foods Limited,Normal,2014-03-26,LTD - Private Company Limited by Shares,2511,MANU,Cork,synthetic
+395568,Carraig Restaurants DAC,Normal,2011-12-12,LTD - Private Company Limited by Shares,5610,HOSP,Westmeath,synthetic
+396222,Moyvalley Hospitality Limited,Normal,2001-02-07,LTD - Private Company Limited by Shares,5610,HOSP,Cork,synthetic
+396612,Northgate Supplies Limited,Normal,2011-10-27,LTD - Private Company Limited by Shares,4690,WHOL,Tipperary,synthetic
+397315,Stonebridge Imports Limited,Normal,1994-11-04,LTD - Private Company Limited by Shares,4690,WHOL,Offaly,synthetic
+398316,Cairn Retail DAC,Normal,2005-07-02,LTD - Private Company Limited by Shares,4719,RETL,Cork,synthetic
+398903,Beacon Builders DAC,Normal,2011-02-05,LTD - Private Company Limited by Shares,4120,CONS,Donegal,synthetic
+399374,Drumlin Retail Limited,Normal,1991-01-15,LTD - Private Company Limited by Shares,4719,RETL,Cork,synthetic
+399654,Fernhill Civil Engineering Limited,Normal,2014-01-02,LTD - Private Company Limited by Shares,4120,CONS,Tipperary,synthetic
+399714,Fernhill Outlets Limited,Normal,2004-06-07,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+399994,Fernhill Clinics Limited,Normal,2007-03-30,LTD - Private Company Limited by Shares,8621,HLTH,Dublin,synthetic
+400014,Dunmore Fabrication Limited,Normal,2014-01-04,LTD - Private Company Limited by Shares,2511,MANU,Tipperary,synthetic
+400088,Moyvalley Foods DAC,Normal,2018-04-02,LTD - Private Company Limited by Shares,2511,MANU,Cork,synthetic
+401391,Moyvalley Advisory DAC,Normal,1998-07-28,LTD - Private Company Limited by Shares,6920,PROF,Laois,synthetic
+401965,Liffey Inns Limited,Normal,2002-11-20,LTD - Private Company Limited by Shares,5610,HOSP,Dublin,synthetic
+402115,Abbeyview Groundworks Limited,Normal,2011-12-19,LTD - Private Company Limited by Shares,4120,CONS,Kerry,synthetic
+402575,Lismore Couriers Limited,Normal,2017-09-03,LTD - Private Company Limited by Shares,4941,TRAN,Dublin,synthetic
+402747,Seaview Lettings Limited,Normal,2006-11-15,LTD - Private Company Limited by Shares,6820,PROP,Kerry,synthetic
+403559,Ardmore Holdings DAC,Normal,2006-07-16,LTD - Private Company Limited by Shares,6820,PROP,Meath,synthetic
+404475,Castlepark Care Services DAC,Normal,2015-08-27,LTD - Private Company Limited by Shares,8621,HLTH,Tipperary,synthetic
+405108,Northgate Haulage DAC,Normal,2007-12-31,LTD - Private Company Limited by Shares,4941,TRAN,Dublin,synthetic
+405310,Seaview Healthcare Limited,Normal,1991-12-03,LTD - Private Company Limited by Shares,8621,HLTH,Cork,synthetic
+405876,Ashgrove Networks Limited,Normal,1991-01-21,LTD - Private Company Limited by Shares,6201,ICT,Galway,synthetic
+408028,Larchfield Developments Limited,Normal,2012-08-13,LTD - Private Company Limited by Shares,4120,CONS,Donegal,synthetic
+408703,Riverside Retail Limited,Normal,2012-06-10,LTD - Private Company Limited by Shares,4719,RETL,Louth,synthetic
+408888,Atlantic Stores Limited,Normal,2006-08-24,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+410239,Castlepark Construction Limited,Normal,1997-07-19,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+410835,Lismore Plastics Limited,Normal,2000-09-02,LTD - Private Company Limited by Shares,2511,MANU,Carlow,synthetic
+411138,Ballyhale Engineering Limited,Normal,2000-01-13,LTD - Private Company Limited by Shares,2511,MANU,Cork,synthetic
+411913,Ballyhale Civil Engineering Limited,Normal,2011-10-08,LTD - Private Company Limited by Shares,4120,CONS,Galway,synthetic
+412130,Cairn Pharmacy Limited,Normal,1996-10-08,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+412319,Inishfree Engineering Limited,Normal,1990-10-19,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+412405,Bramblehill Builders Limited,Normal,2009-11-15,LTD - Private Company Limited by Shares,4120,CONS,Tipperary,synthetic
+412507,Hazelwood Pharmacy DAC,Normal,2003-06-03,LTD - Private Company Limited by Shares,4719,RETL,Limerick,synthetic
+413043,Beacon Manufacturing Limited,Normal,2009-07-10,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+413139,Bramblehill Construction DAC,Normal,2017-02-25,LTD - Private Company Limited by Shares,4120,CONS,Galway,synthetic
+413278,Oakfield Consulting Limited,Normal,2004-09-24,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+413996,Millstream Foods Limited,Normal,1999-10-24,LTD - Private Company Limited by Shares,2511,MANU,Sligo,synthetic
+414065,Silverstrand Supplies Limited,Normal,1997-05-14,LTD - Private Company Limited by Shares,4690,WHOL,Kilkenny,synthetic
+414532,Liffey Civil Engineering Limited,Normal,2018-01-28,LTD - Private Company Limited by Shares,4120,CONS,Louth,synthetic
+415390,Dunmore Haulage Limited,Normal,2018-03-21,LTD - Private Company Limited by Shares,4941,TRAN,Dublin,synthetic
+415677,Ashgrove Stores Limited,Normal,1998-06-17,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+415765,Bramblehill Investments DAC,Normal,2008-04-21,LTD - Private Company Limited by Shares,6820,PROP,Galway,synthetic
+416248,Dunmore Inns Limited,Normal,2010-01-25,LTD - Private Company Limited by Shares,5610,HOSP,Limerick,synthetic
+417490,Cairn Design Limited,Normal,2002-10-09,LTD - Private Company Limited by Shares,6920,PROF,Clare,synthetic
+417523,Carraig Civil Engineering Limited,Normal,2004-05-17,LTD - Private Company Limited by Shares,4120,CONS,Wicklow,synthetic
+418399,Riverside Catering Limited,Normal,1991-02-08,LTD - Private Company Limited by Shares,5610,HOSP,Cork,synthetic
+420405,Corrib Design Limited,Normal,1996-09-29,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+422601,Castlepark Hotels DAC,Normal,1993-03-13,LTD - Private Company Limited by Shares,5610,HOSP,Dublin,synthetic
+422640,Riverside Fabrication Limited,Normal,2004-02-21,LTD - Private Company Limited by Shares,2511,MANU,Westmeath,synthetic
+422643,Ashgrove Groundworks Limited,Normal,1990-11-07,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+424073,Knockmore Property Limited,Normal,1999-03-25,LTD - Private Company Limited by Shares,6820,PROP,Dublin,synthetic
+424628,Millstream Medical Limited,Normal,1991-06-02,LTD - Private Company Limited by Shares,8621,HLTH,Cork,synthetic
+424643,Tullow Data Systems Limited,Normal,2011-10-16,LTD - Private Company Limited by Shares,6201,ICT,Dublin,synthetic
+425407,Brackenridge Data Systems Limited,Normal,2011-12-29,LTD - Private Company Limited by Shares,6201,ICT,Cork,synthetic
+425650,Corrib Technologies DAC,Normal,2006-03-06,LTD - Private Company Limited by Shares,6201,ICT,Cork,synthetic
+425848,Dunmore Digital DAC,Normal,2018-05-09,LTD - Private Company Limited by Shares,6201,ICT,Limerick,synthetic
+426778,Glenbrook Estates Limited,Normal,2004-12-31,LTD - Private Company Limited by Shares,6820,PROP,Cork,synthetic
+427608,Carraig Home & Garden Limited,Normal,1996-02-12,LTD - Private Company Limited by Shares,4719,RETL,Cork,synthetic
+430386,Kilbrack Manufacturing Limited,Normal,2003-05-27,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+430458,Drumlin Trading DAC,Normal,2010-12-11,LTD - Private Company Limited by Shares,4690,WHOL,Galway,synthetic
+430556,Knockmore Retail Limited,Normal,2013-11-09,LTD - Private Company Limited by Shares,4719,RETL,Cork,synthetic
+430889,Midland Wholesale DAC,Normal,1997-08-30,LTD - Private Company Limited by Shares,4690,WHOL,Galway,synthetic
+430998,Hazelwood Couriers Limited,Normal,1993-10-17,LTD - Private Company Limited by Shares,4941,TRAN,Dublin,synthetic
+431025,Ashgrove Home & Garden Limited,Normal,2010-04-24,LTD - Private Company Limited by Shares,4719,RETL,Mayo,synthetic
+431372,Abbeyview Consulting DAC,Normal,1998-12-20,LTD - Private Company Limited by Shares,6920,PROF,Roscommon,synthetic
+431786,Liffey Freight Limited,Normal,2003-09-30,LTD - Private Company Limited by Shares,4941,TRAN,Dublin,synthetic
+432408,Moyvalley Inns Limited,Normal,2001-04-28,LTD - Private Company Limited by Shares,5610,HOSP,Dublin,synthetic
+433552,Atlantic Engineering Services Limited,Normal,1990-12-13,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+434060,Beacon Catering DAC,Normal,2013-09-02,LTD - Private Company Limited by Shares,5610,HOSP,Dublin,synthetic
+434248,Slaney Foods Limited,Normal,2009-05-01,LTD - Private Company Limited by Shares,2511,MANU,Kildare,synthetic
+434764,Hazelwood Fabrication Limited,Normal,1995-05-02,LTD - Private Company Limited by Shares,2511,MANU,Louth,synthetic
+435068,Greenane Networks Limited,Normal,2005-02-11,LTD - Private Company Limited by Shares,6201,ICT,Dublin,synthetic
+435786,Ardmore Logistics DAC,Normal,2010-04-08,LTD - Private Company Limited by Shares,4941,TRAN,Dublin,synthetic
+436615,Inishfree Advisory Limited,Normal,1992-08-28,LTD - Private Company Limited by Shares,6920,PROF,Cork,synthetic
+436934,Corrib Data Systems DAC,Normal,2008-12-14,LTD - Private Company Limited by Shares,6201,ICT,Cork,synthetic
+436953,Millstream Inns Limited,Normal,2015-08-18,LTD - Private Company Limited by Shares,5610,HOSP,Kerry,synthetic
+437478,Harbour Clinics DAC,Normal,2000-09-15,LTD - Private Company Limited by Shares,8621,HLTH,Kilkenny,synthetic
+437825,Dunmore Groundworks Limited,Normal,2017-07-13,LTD - Private Company Limited by Shares,4120,CONS,Tipperary,synthetic
+439187,Millstream Manufacturing DAC,Normal,2014-08-23,LTD - Private Company Limited by Shares,2511,MANU,Galway,synthetic
+439386,Bramblehill Plastics Limited,Normal,1992-02-24,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+440052,Harbour Trading Limited,Normal,1991-05-09,LTD - Private Company Limited by Shares,4690,WHOL,Tipperary,synthetic
+440162,Inishfree Networks Limited,Normal,2006-04-21,LTD - Private Company Limited by Shares,6201,ICT,Dublin,synthetic
+441531,Riverside Digital Limited,Normal,2011-09-20,LTD - Private Company Limited by Shares,6201,ICT,Dublin,synthetic
+441719,Corrib Outlets DAC,Normal,1999-12-01,LTD - Private Company Limited by Shares,4719,RETL,Kildare,synthetic
+442038,Hazelwood Networks DAC,Normal,2014-05-17,LTD - Private Company Limited by Shares,6201,ICT,Kerry,synthetic
+442425,Castlepark Transport Limited,Normal,2010-11-24,LTD - Private Company Limited by Shares,4941,TRAN,Donegal,synthetic
+444047,Corrib Outlets Limited,Normal,2003-11-18,LTD - Private Company Limited by Shares,4719,RETL,Galway,synthetic
+445898,Castlepark Home & Garden Limited,Normal,1995-12-15,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+446091,Marlfield Couriers Limited,Normal,1995-04-20,LTD - Private Company Limited by Shares,4941,TRAN,Dublin,synthetic
+446301,Kilbrack Design Limited,Normal,2000-08-25,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+446817,Glenbrook Consulting DAC,Normal,2015-07-24,LTD - Private Company Limited by Shares,6920,PROF,Kerry,synthetic
+448069,Inishfree Pharmacy Limited,Normal,2012-12-28,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+449583,Moyvalley Construction DAC,Normal,1996-11-05,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+451824,Harbour Advisory Limited,Normal,1999-07-27,LTD - Private Company Limited by Shares,6920,PROF,Donegal,synthetic
+451930,Midland Builders Limited,Normal,1993-03-27,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+452469,Midland Technologies Limited,Normal,2013-10-22,LTD - Private Company Limited by Shares,6201,ICT,Limerick,synthetic
+453590,Corrib Engineering Services Limited,Normal,1998-08-03,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+454054,Inishfree Restaurants DAC,Normal,1999-05-26,LTD - Private Company Limited by Shares,5610,HOSP,Donegal,synthetic
+454534,Brackenridge Data Systems DAC,Normal,2002-10-09,LTD - Private Company Limited by Shares,6201,ICT,Galway,synthetic
+454601,Riverside Logistics Limited,Normal,2002-03-12,LTD - Private Company Limited by Shares,4941,TRAN,Dublin,synthetic
+456763,Corrib Advisory Limited,Normal,2012-10-09,LTD - Private Company Limited by Shares,6920,PROF,Wicklow,synthetic
+457111,Riverside Engineering Limited,Normal,2002-11-23,LTD - Private Company Limited by Shares,2511,MANU,Kerry,synthetic
+457490,Kilbrack Investments Limited,Normal,1990-09-19,LTD - Private Company Limited by Shares,6820,PROP,Kilkenny,synthetic
+458233,Boyne Foods Limited,Normal,2002-08-23,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+458304,Ardmore Construction DAC,Normal,2003-08-25,LTD - Private Company Limited by Shares,4120,CONS,Cork,synthetic
+458327,Moyvalley Haulage Limited,Normal,2003-12-10,LTD - Private Company Limited by Shares,4941,TRAN,Offaly,synthetic
+459545,Westlink Construction Limited,Normal,1998-10-16,LTD - Private Company Limited by Shares,4120,CONS,Kildare,synthetic
+460582,Greenane Data Systems Limited,Normal,2017-09-12,LTD - Private Company Limited by Shares,6201,ICT,Dublin,synthetic
+460918,Beacon Design Limited,Normal,2009-08-27,LTD - Private Company Limited by Shares,6920,PROF,Meath,synthetic
+461886,Kilbrack Engineering Services DAC,Normal,2018-06-05,LTD - Private Company Limited by Shares,6920,PROF,Meath,synthetic
+462314,Stonebridge Plastics Limited,Normal,1998-09-21,LTD - Private Company Limited by Shares,2511,MANU,Donegal,synthetic
+462883,Atlantic Outlets Limited,Normal,2004-02-04,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+463104,Tullow Transport Limited,Normal,2013-10-06,LTD - Private Company Limited by Shares,4941,TRAN,Cork,synthetic
+463168,Copperbeech Outlets Limited,Normal,1997-12-18,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+463794,Abbeyview Advisory Limited,Normal,1997-05-02,LTD - Private Company Limited by Shares,6920,PROF,Kildare,synthetic
+463868,Brackenridge Networks Limited,Normal,2017-10-28,LTD - Private Company Limited by Shares,6201,ICT,Dublin,synthetic
+464560,Atlantic Healthcare Limited,Normal,2007-04-10,LTD - Private Company Limited by Shares,8621,HLTH,Limerick,synthetic
+465191,Drumlin Stores Limited,Normal,2007-02-27,LTD - Private Company Limited by Shares,4719,RETL,Kildare,synthetic
+465690,Brackenridge Construction Limited,Normal,2010-04-05,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+467080,Drumlin Care Services Limited,Normal,2013-07-21,LTD - Private Company Limited by Shares,8621,HLTH,Clare,synthetic
+467131,Greenane Software Limited,Normal,2011-09-20,LTD - Private Company Limited by Shares,6201,ICT,Kerry,synthetic
+467864,Northgate Engineering Services Limited,Normal,2009-02-18,LTD - Private Company Limited by Shares,6920,PROF,Limerick,synthetic
+468241,Hazelwood Advisory Limited,Normal,1990-11-10,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+470205,Bramblehill Civil Engineering Limited,Normal,2017-10-27,LTD - Private Company Limited by Shares,4120,CONS,Galway,synthetic
+471626,Silverstrand Design DAC,Normal,1990-02-20,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+473977,Glenbrook Imports DAC,Normal,2006-01-05,LTD - Private Company Limited by Shares,4690,WHOL,Dublin,synthetic
+474009,Larchfield Haulage Limited,Normal,2014-01-21,LTD - Private Company Limited by Shares,4941,TRAN,Kildare,synthetic
+474040,Glenbrook Networks DAC,Normal,2011-07-31,LTD - Private Company Limited by Shares,6201,ICT,Dublin,synthetic
+474685,Beacon Foods Limited,Normal,2000-07-17,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+475032,Silverstrand Haulage Limited,Normal,1992-01-18,LTD - Private Company Limited by Shares,4941,TRAN,Galway,synthetic
+475529,Fernhill Builders DAC,Normal,2004-02-27,LTD - Private Company Limited by Shares,4120,CONS,Meath,synthetic
+475892,Tullow Groundworks Limited,Normal,2006-08-27,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+476858,Bramblehill Developments DAC,Normal,2017-09-02,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+478837,Ballyhale Investments Limited,Normal,1993-05-20,LTD - Private Company Limited by Shares,6820,PROP,Dublin,synthetic
+479593,Millstream Logistics DAC,Normal,2015-06-30,LTD - Private Company Limited by Shares,4941,TRAN,Dublin,synthetic
+479777,Corrib Clinics Limited,Normal,2012-02-28,LTD - Private Company Limited by Shares,8621,HLTH,Dublin,synthetic
+482114,Castlepark Holdings DAC,Normal,1993-10-24,LTD - Private Company Limited by Shares,6820,PROP,Cavan,synthetic
+482125,Marlfield Hotels Limited,Normal,1998-02-11,LTD - Private Company Limited by Shares,5610,HOSP,Kilkenny,synthetic
+483605,Seaview Logistics Limited,Normal,2002-09-19,LTD - Private Company Limited by Shares,4941,TRAN,Galway,synthetic
+484017,Glenbrook Distribution Limited,Normal,2014-03-27,LTD - Private Company Limited by Shares,4690,WHOL,Limerick,synthetic
+484029,Bramblehill Hotels Limited,Normal,2001-06-17,LTD - Private Company Limited by Shares,5610,HOSP,Dublin,synthetic
+484384,Lismore Digital DAC,Normal,2004-02-06,LTD - Private Company Limited by Shares,6201,ICT,Limerick,synthetic
+485045,Brackenridge Restaurants Limited,Normal,1990-08-16,LTD - Private Company Limited by Shares,5610,HOSP,Kildare,synthetic
+486248,Northgate Fabrication Limited,Normal,1999-03-10,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+486310,Copperbeech Pharmacy Limited,Normal,1999-09-26,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+488042,Bramblehill Construction Limited,Normal,2016-09-12,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+488354,Carraig Investments Limited,Normal,2004-04-26,LTD - Private Company Limited by Shares,6820,PROP,Cork,synthetic
+488501,Slaney Care Services Limited,Normal,1998-10-08,LTD - Private Company Limited by Shares,8621,HLTH,Kilkenny,synthetic
+489215,Inishfree Fabrication Limited,Normal,2015-04-21,LTD - Private Company Limited by Shares,2511,MANU,Louth,synthetic
+489307,Westlink Retail Limited,Normal,1991-06-09,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+489509,Millstream Advisory Limited,Normal,1994-02-17,LTD - Private Company Limited by Shares,6920,PROF,Offaly,synthetic
+489810,Ardmore Groundworks DAC,Normal,2007-07-29,LTD - Private Company Limited by Shares,4120,CONS,Louth,synthetic
+490375,Boyne Pharmacy DAC,Normal,2000-02-14,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+491394,Boyne Software DAC,Normal,2016-04-24,LTD - Private Company Limited by Shares,6201,ICT,Waterford,synthetic
+491783,Brackenridge Builders Limited,Normal,1994-03-08,LTD - Private Company Limited by Shares,4120,CONS,Clare,synthetic
+492475,Slaney Developments Limited,Normal,2018-03-08,LTD - Private Company Limited by Shares,4120,CONS,Kildare,synthetic
+492552,Midland Software DAC,Normal,2016-12-30,LTD - Private Company Limited by Shares,6201,ICT,Limerick,synthetic
+493560,Fernhill Property Limited,Normal,2007-01-30,LTD - Private Company Limited by Shares,6820,PROP,Kildare,synthetic
+493658,Riverside Supplies Limited,Normal,1998-04-22,LTD - Private Company Limited by Shares,4690,WHOL,Dublin,synthetic
+498625,Copperbeech Investments Limited,Normal,2010-06-17,LTD - Private Company Limited by Shares,6820,PROP,Sligo,synthetic
+499292,Seaview Construction Limited,Normal,2008-01-07,LTD - Private Company Limited by Shares,4120,CONS,Tipperary,synthetic
+503178,Liffey Accountants Limited,Normal,2013-09-20,LTD - Private Company Limited by Shares,6920,PROF,Kerry,synthetic
+503645,Knockmore Builders Limited,Normal,2005-09-13,LTD - Private Company Limited by Shares,4120,CONS,Meath,synthetic
+503704,Larchfield Consulting Limited,Normal,1995-08-12,LTD - Private Company Limited by Shares,6920,PROF,Limerick,synthetic
+504081,Copperbeech Foods DAC,Normal,2003-06-10,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+504470,Corrib Retail Limited,Normal,2005-02-25,LTD - Private Company Limited by Shares,4719,RETL,Cork,synthetic
+506155,Kilbrack Groundworks Limited,Normal,1995-02-24,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+506985,Hazelwood Dental Limited,Normal,2012-05-30,LTD - Private Company Limited by Shares,8621,HLTH,Tipperary,synthetic
+507201,Seaview Hospitality DAC,Normal,1991-12-21,LTD - Private Company Limited by Shares,5610,HOSP,Dublin,synthetic
+507522,Ballyhale Couriers Limited,Normal,1992-08-31,LTD - Private Company Limited by Shares,4941,TRAN,Kildare,synthetic
+510825,Riverside Home & Garden DAC,Normal,1999-06-07,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+510948,Glenbrook Catering DAC,Normal,1999-11-03,LTD - Private Company Limited by Shares,5610,HOSP,Kildare,synthetic
+511303,Marlfield Inns Limited,Normal,2000-12-17,LTD - Private Company Limited by Shares,5610,HOSP,Tipperary,synthetic
+513285,Slaney Distribution Limited,Normal,1999-02-14,LTD - Private Company Limited by Shares,4690,WHOL,Galway,synthetic
+513649,Lismore Developments Limited,Normal,1999-04-26,LTD - Private Company Limited by Shares,4120,CONS,Laois,synthetic
+517484,Copperbeech Engineering DAC,Normal,2013-07-30,LTD - Private Company Limited by Shares,2511,MANU,Clare,synthetic
+517852,Abbeyview Distribution Limited,Normal,1998-10-26,LTD - Private Company Limited by Shares,4690,WHOL,Galway,synthetic
+518365,Inishfree Couriers Limited,Normal,1999-04-26,LTD - Private Company Limited by Shares,4941,TRAN,Tipperary,synthetic
+519262,Beacon Haulage DAC,Normal,1991-02-10,LTD - Private Company Limited by Shares,4941,TRAN,Roscommon,synthetic
+520995,Corrib Consulting DAC,Normal,1990-05-08,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+521186,Northgate Consulting Limited,Normal,2017-10-08,LTD - Private Company Limited by Shares,6920,PROF,Kildare,synthetic
+521203,Riverside Couriers Limited,Normal,2004-10-23,LTD - Private Company Limited by Shares,4941,TRAN,Westmeath,synthetic
+521747,Abbeyview Accountants Limited,Normal,2009-08-04,LTD - Private Company Limited by Shares,6920,PROF,Cork,synthetic
+523219,Hazelwood Trading Limited,Normal,2015-12-04,LTD - Private Company Limited by Shares,4690,WHOL,Tipperary,synthetic
+524351,Seaview Outlets Limited,Normal,1991-10-01,LTD - Private Company Limited by Shares,4719,RETL,Mayo,synthetic
+524440,Corrib Data Systems Limited,Normal,2010-07-10,LTD - Private Company Limited by Shares,6201,ICT,Dublin,synthetic
+524483,Ashgrove Construction DAC,Normal,2000-12-03,LTD - Private Company Limited by Shares,4120,CONS,Cavan,synthetic
+524567,Hazelwood Civil Engineering Limited,Normal,2011-01-11,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+525018,Harbour Couriers Limited,Normal,1999-07-25,LTD - Private Company Limited by Shares,4941,TRAN,Donegal,synthetic
+526048,Slaney Advisory Limited,Normal,2006-04-19,LTD - Private Company Limited by Shares,6920,PROF,Clare,synthetic
+526234,Clonmore Groundworks Limited,Normal,2013-10-31,LTD - Private Company Limited by Shares,4120,CONS,Waterford,synthetic
+526279,Silverstrand Trading Limited,Normal,2001-10-13,LTD - Private Company Limited by Shares,4690,WHOL,Tipperary,synthetic
+526894,Inishfree Consulting DAC,Normal,2015-08-06,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+527149,Corrib Groundworks Limited,Normal,2005-08-10,LTD - Private Company Limited by Shares,4120,CONS,Meath,synthetic
+527223,Marlfield Hospitality Limited,Normal,2013-11-15,LTD - Private Company Limited by Shares,5610,HOSP,Dublin,synthetic
+527602,Slaney Transport Limited,Normal,2000-12-22,LTD - Private Company Limited by Shares,4941,TRAN,Dublin,synthetic
+527762,Bramblehill Engineering Limited,Normal,1995-06-06,LTD - Private Company Limited by Shares,2511,MANU,Kilkenny,synthetic
+529824,Drumlin Fabrication DAC,Normal,2005-08-15,LTD - Private Company Limited by Shares,2511,MANU,Cork,synthetic
+530429,Stonebridge Freight Limited,Normal,1998-03-11,LTD - Private Company Limited by Shares,4941,TRAN,Donegal,synthetic
+530669,Harbour Retail Limited,Normal,1998-08-23,LTD - Private Company Limited by Shares,4719,RETL,Cavan,synthetic
+530752,Tullow Digital Limited,Normal,2011-10-11,LTD - Private Company Limited by Shares,6201,ICT,Dublin,synthetic
+530849,Dunmore Pharmacy Limited,Normal,2015-06-07,LTD - Private Company Limited by Shares,4719,RETL,Cork,synthetic
+531231,Dunmore Restaurants Limited,Normal,1994-09-24,LTD - Private Company Limited by Shares,5610,HOSP,Meath,synthetic
+531550,Knockmore Transport DAC,Normal,1999-05-19,LTD - Private Company Limited by Shares,4941,TRAN,Dublin,synthetic
+532301,Northgate Engineering Services DAC,Normal,2012-09-01,LTD - Private Company Limited by Shares,6920,PROF,Cork,synthetic
+532556,Greenane Accountants Limited,Normal,2001-11-09,LTD - Private Company Limited by Shares,6920,PROF,Kildare,synthetic
+534149,Silverstrand Networks DAC,Normal,1999-10-29,LTD - Private Company Limited by Shares,6201,ICT,Roscommon,synthetic
+534630,Copperbeech Manufacturing Limited,Normal,1990-11-20,LTD - Private Company Limited by Shares,2511,MANU,Kerry,synthetic
+534733,Liffey Design DAC,Normal,2005-11-03,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+535373,Greenane Retail Limited,Normal,2005-05-15,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+535399,Ballyhale Design Limited,Normal,2014-07-15,LTD - Private Company Limited by Shares,6920,PROF,Limerick,synthetic
+535470,Drumlin Civil Engineering DAC,Normal,2015-01-20,LTD - Private Company Limited by Shares,4120,CONS,Meath,synthetic
+535634,Glenbrook Data Systems Limited,Normal,1999-05-26,LTD - Private Company Limited by Shares,6201,ICT,Galway,synthetic
+537053,Rathcool Networks Limited,Normal,1997-07-23,LTD - Private Company Limited by Shares,6201,ICT,Kerry,synthetic
+537536,Drumlin Outlets Limited,Normal,1991-02-28,LTD - Private Company Limited by Shares,4719,RETL,Meath,synthetic
+538824,Hazelwood Foods Limited,Normal,2015-05-31,LTD - Private Company Limited by Shares,2511,MANU,Longford,synthetic
+539212,Fernhill Data Systems Limited,Normal,1992-08-19,LTD - Private Company Limited by Shares,6201,ICT,Dublin,synthetic
+539310,Boyne Home & Garden Limited,Normal,2001-05-12,LTD - Private Company Limited by Shares,4719,RETL,Cork,synthetic
+541084,Bramblehill Accountants Limited,Normal,1998-05-08,LTD - Private Company Limited by Shares,6920,PROF,Kilkenny,synthetic
+543002,Abbeyview Catering DAC,Normal,1997-07-03,LTD - Private Company Limited by Shares,5610,HOSP,Dublin,synthetic
+543198,Ardmore Engineering Services Limited,Normal,2001-12-25,LTD - Private Company Limited by Shares,6920,PROF,Cork,synthetic
+543824,Brackenridge Engineering Limited,Normal,2003-04-30,LTD - Private Company Limited by Shares,2511,MANU,Galway,synthetic
+544731,Inishfree Medical Limited,Normal,2010-07-18,LTD - Private Company Limited by Shares,8621,HLTH,Dublin,synthetic
+544864,Bramblehill Manufacturing Limited,Normal,2007-06-08,LTD - Private Company Limited by Shares,2511,MANU,Kildare,synthetic
+545295,Fernhill Home & Garden Limited,Normal,1997-10-13,LTD - Private Company Limited by Shares,4719,RETL,Waterford,synthetic
+545316,Ardmore Imports Limited,Normal,1996-12-19,LTD - Private Company Limited by Shares,4690,WHOL,Cork,synthetic
+545618,Beacon Groundworks Limited,Normal,2003-11-07,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+546369,Carraig Transport DAC,Normal,1993-04-01,LTD - Private Company Limited by Shares,4941,TRAN,Dublin,synthetic
+546629,Abbeyview Hotels DAC,Normal,1996-01-13,LTD - Private Company Limited by Shares,5610,HOSP,Tipperary,synthetic
+547076,Ashgrove Freight Limited,Normal,2005-12-28,LTD - Private Company Limited by Shares,4941,TRAN,Dublin,synthetic
+547289,Kilbrack Dental DAC,Normal,1990-06-18,LTD - Private Company Limited by Shares,8621,HLTH,Louth,synthetic
+547374,Silverstrand Catering Limited,Normal,2014-12-20,LTD - Private Company Limited by Shares,5610,HOSP,Dublin,synthetic
+548213,Liffey Distribution Limited,Normal,2008-09-04,LTD - Private Company Limited by Shares,4690,WHOL,Dublin,synthetic
+548475,Carraig Builders Limited,Normal,1998-07-13,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+548484,Tullow Catering Limited,Normal,1995-12-26,LTD - Private Company Limited by Shares,5610,HOSP,Offaly,synthetic
+548694,Northgate Technologies Limited,Normal,1992-11-17,LTD - Private Company Limited by Shares,6201,ICT,Dublin,synthetic
+549240,Larchfield Restaurants Limited,Normal,2002-03-17,LTD - Private Company Limited by Shares,5610,HOSP,Donegal,synthetic
+549303,Ashgrove Technologies Limited,Normal,2001-02-09,LTD - Private Company Limited by Shares,6201,ICT,Cork,synthetic
+549410,Beacon Consulting Limited,Normal,1991-06-23,LTD - Private Company Limited by Shares,6920,PROF,Mayo,synthetic
+549787,Drumlin Engineering Services DAC,Normal,1995-02-23,LTD - Private Company Limited by Shares,6920,PROF,Sligo,synthetic
+549858,Kilbrack Networks DAC,Normal,2011-10-12,LTD - Private Company Limited by Shares,6201,ICT,Cork,synthetic
+550580,Knockmore Technologies DAC,Normal,1999-06-01,LTD - Private Company Limited by Shares,6201,ICT,Offaly,synthetic
+550857,Riverside Technologies Limited,Normal,2011-04-30,LTD - Private Company Limited by Shares,6201,ICT,Dublin,synthetic
+551198,Bramblehill Estates Limited,Normal,1992-05-16,LTD - Private Company Limited by Shares,6820,PROP,Kerry,synthetic
+551746,Ballyhale Inns Limited,Normal,2008-11-21,LTD - Private Company Limited by Shares,5610,HOSP,Cork,synthetic
+551972,Knockmore Catering Limited,Normal,2002-02-17,LTD - Private Company Limited by Shares,5610,HOSP,Cork,synthetic
+552610,Glenbrook Home & Garden DAC,Normal,2004-04-07,LTD - Private Company Limited by Shares,4719,RETL,Tipperary,synthetic
+554968,Abbeyview Software Limited,Normal,1993-10-20,LTD - Private Company Limited by Shares,6201,ICT,Tipperary,synthetic
+555768,Glenbrook Builders DAC,Normal,1998-06-15,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+556226,Rathcool Holdings Limited,Normal,2001-07-09,LTD - Private Company Limited by Shares,6820,PROP,Dublin,synthetic
+557332,Knockmore Restaurants Limited,Normal,1995-08-23,LTD - Private Company Limited by Shares,5610,HOSP,Sligo,synthetic
+558042,Ardmore Home & Garden Limited,Normal,2014-03-15,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+561085,Seaview Haulage Limited,Normal,2006-09-28,LTD - Private Company Limited by Shares,4941,TRAN,Galway,synthetic
+561630,Larchfield Plastics Limited,Normal,2013-08-07,LTD - Private Company Limited by Shares,2511,MANU,Longford,synthetic
+563065,Abbeyview Stores Limited,Normal,2003-01-04,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+563792,Riverside Builders DAC,Normal,2011-08-22,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+564084,Kilbrack Hotels Limited,Normal,2005-06-26,LTD - Private Company Limited by Shares,5610,HOSP,Carlow,synthetic
+564204,Midland Accountants DAC,Normal,1999-04-02,LTD - Private Company Limited by Shares,6920,PROF,Kerry,synthetic
+564269,Brackenridge Civil Engineering Limited,Normal,1999-08-08,LTD - Private Company Limited by Shares,4120,CONS,Kilkenny,synthetic
+564528,Boyne Builders DAC,Normal,1999-09-25,LTD - Private Company Limited by Shares,4120,CONS,Kildare,synthetic
+564650,Midland Clinics Limited,Normal,1996-01-04,LTD - Private Company Limited by Shares,8621,HLTH,Dublin,synthetic
+564937,Seaview Haulage DAC,Normal,2018-02-16,LTD - Private Company Limited by Shares,4941,TRAN,Mayo,synthetic
+568118,Larchfield Groundworks Limited,Normal,1999-04-02,LTD - Private Company Limited by Shares,4120,CONS,Louth,synthetic
+568124,Knockmore Home & Garden DAC,Normal,1997-04-03,LTD - Private Company Limited by Shares,4719,RETL,Galway,synthetic
+568544,Ashgrove Couriers Limited,Normal,1991-01-03,LTD - Private Company Limited by Shares,4941,TRAN,Dublin,synthetic
+569378,Larchfield Builders Limited,Normal,2004-08-08,LTD - Private Company Limited by Shares,4120,CONS,Leitrim,synthetic
+569666,Ashgrove Estates Limited,Normal,2005-11-06,LTD - Private Company Limited by Shares,6820,PROP,Cork,synthetic
+570722,Drumlin Transport DAC,Normal,2009-01-20,LTD - Private Company Limited by Shares,4941,TRAN,Clare,synthetic
+571588,Oakfield Data Systems DAC,Normal,2007-06-21,LTD - Private Company Limited by Shares,6201,ICT,Galway,synthetic
+571769,Beacon Couriers DAC,Normal,2014-04-28,LTD - Private Company Limited by Shares,4941,TRAN,Meath,synthetic
+572904,Millstream Home & Garden Limited,Normal,2007-04-13,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+573460,Dunmore Consulting DAC,Normal,2011-06-01,LTD - Private Company Limited by Shares,6920,PROF,Wexford,synthetic
+574655,Tullow Retail DAC,Normal,2013-03-30,LTD - Private Company Limited by Shares,4719,RETL,Galway,synthetic
+575763,Boyne Wholesale Limited,Normal,2003-01-23,LTD - Private Company Limited by Shares,4690,WHOL,Dublin,synthetic
+576102,Ballyhale Stores Limited,Normal,2015-12-25,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+576914,Ballyhale Foods Limited,Normal,2010-01-28,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+577514,Fernhill Developments Limited,Normal,1998-07-10,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+577525,Riverside Haulage Limited,Normal,2000-05-27,LTD - Private Company Limited by Shares,4941,TRAN,Cork,synthetic
+578256,Abbeyview Property Limited,Normal,1994-08-27,LTD - Private Company Limited by Shares,6820,PROP,Louth,synthetic
+578557,Moyvalley Healthcare Limited,Normal,1999-03-19,LTD - Private Company Limited by Shares,8621,HLTH,Wexford,synthetic
+579628,Marlfield Technologies Limited,Normal,2004-10-16,LTD - Private Company Limited by Shares,6201,ICT,Dublin,synthetic
+579708,Rathcool Civil Engineering DAC,Normal,1996-09-09,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+580664,Lismore Hospitality Limited,Normal,2012-12-23,LTD - Private Company Limited by Shares,5610,HOSP,Dublin,synthetic
+581230,Westlink Foods DAC,Normal,1997-09-05,LTD - Private Company Limited by Shares,2511,MANU,Tipperary,synthetic
+581307,Marlfield Accountants Limited,Normal,1995-06-01,LTD - Private Company Limited by Shares,6920,PROF,Limerick,synthetic
+581330,Drumlin Property Limited,Normal,2014-11-12,LTD - Private Company Limited by Shares,6820,PROP,Tipperary,synthetic
+581331,Knockmore Pharmacy Limited,Normal,2010-08-11,LTD - Private Company Limited by Shares,4719,RETL,Westmeath,synthetic
+581397,Millstream Logistics Limited,Normal,2016-05-27,LTD - Private Company Limited by Shares,4941,TRAN,Cork,synthetic
+581552,Kilbrack Advisory Limited,Normal,1991-03-17,LTD - Private Company Limited by Shares,6920,PROF,Meath,synthetic
+581705,Millstream Construction Limited,Normal,2016-04-06,LTD - Private Company Limited by Shares,4120,CONS,Limerick,synthetic
+583558,Silverstrand Builders DAC,Normal,2011-04-06,LTD - Private Company Limited by Shares,4120,CONS,Louth,synthetic
+583702,Carraig Hospitality Limited,Normal,2001-10-04,LTD - Private Company Limited by Shares,5610,HOSP,Dublin,synthetic
+583722,Larchfield Hotels DAC,Normal,2013-11-18,LTD - Private Company Limited by Shares,5610,HOSP,Limerick,synthetic
+586301,Silverstrand Hotels Limited,Normal,2010-03-07,LTD - Private Company Limited by Shares,5610,HOSP,Dublin,synthetic
+586694,Marlfield Outlets Limited,Normal,1996-06-09,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+588816,Abbeyview Catering Limited,Normal,2016-06-07,LTD - Private Company Limited by Shares,5610,HOSP,Kildare,synthetic
+589421,Marlfield Pharmacy Limited,Normal,2013-10-07,LTD - Private Company Limited by Shares,4719,RETL,Clare,synthetic
+590809,Rathcool Engineering DAC,Normal,2011-07-22,LTD - Private Company Limited by Shares,2511,MANU,Clare,synthetic
+591187,Moyvalley Retail Limited,Normal,2006-04-06,LTD - Private Company Limited by Shares,4719,RETL,Monaghan,synthetic
+591724,Hazelwood Construction Limited,Normal,2002-07-27,LTD - Private Company Limited by Shares,4120,CONS,Cork,synthetic
+591813,Lismore Inns Limited,Normal,1995-11-30,LTD - Private Company Limited by Shares,5610,HOSP,Dublin,synthetic
+591889,Riverside Groundworks Limited,Normal,2013-04-01,LTD - Private Company Limited by Shares,4120,CONS,Louth,synthetic
+592017,Rathcool Builders Limited,Normal,2003-08-11,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+592115,Dunmore Engineering Services DAC,Normal,2010-10-04,LTD - Private Company Limited by Shares,6920,PROF,Cork,synthetic
+592180,Atlantic Advisory Limited,Normal,1990-10-04,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+592315,Greenane Trading Limited,Normal,1996-10-17,LTD - Private Company Limited by Shares,4690,WHOL,Waterford,synthetic
+594667,Stonebridge Outlets Limited,Normal,2008-09-12,LTD - Private Company Limited by Shares,4719,RETL,Limerick,synthetic
+595257,Moyvalley Supplies Limited,Normal,1991-03-26,LTD - Private Company Limited by Shares,4690,WHOL,Wicklow,synthetic
+595742,Carraig Technologies Limited,Normal,2010-05-10,LTD - Private Company Limited by Shares,6201,ICT,Dublin,synthetic
+596790,Drumlin Healthcare Limited,Normal,2007-01-17,LTD - Private Company Limited by Shares,8621,HLTH,Clare,synthetic
+597250,Marlfield Fabrication DAC,Normal,2010-05-02,LTD - Private Company Limited by Shares,2511,MANU,Cork,synthetic
+597930,Copperbeech Consulting DAC,Normal,2005-03-22,LTD - Private Company Limited by Shares,6920,PROF,Galway,synthetic
+598115,Tullow Inns Limited,Normal,1997-02-23,LTD - Private Company Limited by Shares,5610,HOSP,Limerick,synthetic
+598502,Marlfield Advisory Limited,Normal,2001-12-05,LTD - Private Company Limited by Shares,6920,PROF,Tipperary,synthetic
+598644,Stonebridge Clinics Limited,Normal,1996-06-08,LTD - Private Company Limited by Shares,8621,HLTH,Waterford,synthetic
+598674,Rathcool Engineering Services Limited,Normal,2013-07-09,LTD - Private Company Limited by Shares,6920,PROF,Mayo,synthetic
+598763,Ardmore Builders Limited,Normal,2016-04-22,LTD - Private Company Limited by Shares,4120,CONS,Wexford,synthetic
+600232,Ashgrove Retail Limited,Normal,2018-03-23,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+601126,Seaview Fabrication Limited,Normal,2001-05-24,LTD - Private Company Limited by Shares,2511,MANU,Cavan,synthetic
+601420,Castlepark Healthcare Limited,Normal,1997-06-11,LTD - Private Company Limited by Shares,8621,HLTH,Dublin,synthetic
+603226,Dunmore Catering Limited,Normal,1997-12-20,LTD - Private Company Limited by Shares,5610,HOSP,Kilkenny,synthetic
+603714,Dunmore Care Services Limited,Normal,2006-04-15,LTD - Private Company Limited by Shares,8621,HLTH,Tipperary,synthetic
+604448,Beacon Accountants Limited,Normal,2015-08-14,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+604648,Brackenridge Wholesale Limited,Normal,2010-12-21,LTD - Private Company Limited by Shares,4690,WHOL,Dublin,synthetic
+604839,Cairn Home & Garden DAC,Normal,2002-09-19,LTD - Private Company Limited by Shares,4719,RETL,Galway,synthetic
+606366,Lismore Hotels Limited,Normal,1992-12-06,LTD - Private Company Limited by Shares,5610,HOSP,Dublin,synthetic
+607202,Tullow Estates DAC,Normal,2008-08-10,LTD - Private Company Limited by Shares,6820,PROP,Tipperary,synthetic
+607612,Seaview Civil Engineering Limited,Normal,1998-04-12,LTD - Private Company Limited by Shares,4120,CONS,Galway,synthetic
+608058,Greenane Logistics Limited,Normal,2004-03-25,LTD - Private Company Limited by Shares,4941,TRAN,Waterford,synthetic
+608139,Seaview Plastics DAC,Normal,2015-03-07,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+608719,Oakfield Retail Limited,Normal,1997-09-14,LTD - Private Company Limited by Shares,4719,RETL,Galway,synthetic
+608813,Fernhill Inns Limited,Normal,2002-02-22,LTD - Private Company Limited by Shares,5610,HOSP,Dublin,synthetic
+609717,Castlepark Care Services Limited,Normal,1990-07-16,LTD - Private Company Limited by Shares,8621,HLTH,Cork,synthetic
+609953,Oakfield Digital DAC,Normal,2010-08-16,LTD - Private Company Limited by Shares,6201,ICT,Cork,synthetic
+610068,Clonmore Hospitality DAC,Normal,2011-11-18,LTD - Private Company Limited by Shares,5610,HOSP,Donegal,synthetic
+610481,Cairn Property Limited,Normal,1991-11-23,LTD - Private Company Limited by Shares,6820,PROP,Kilkenny,synthetic
+610703,Liffey Digital Limited,Normal,1998-09-15,LTD - Private Company Limited by Shares,6201,ICT,Meath,synthetic
+610810,Millstream Investments Limited,Normal,2016-03-29,LTD - Private Company Limited by Shares,6820,PROP,Westmeath,synthetic
+611009,Cairn Imports Limited,Normal,2004-04-25,LTD - Private Company Limited by Shares,4690,WHOL,Waterford,synthetic
+611513,Moyvalley Software Limited,Normal,1993-01-21,LTD - Private Company Limited by Shares,6201,ICT,Laois,synthetic
+611761,Riverside Stores Limited,Normal,2010-02-04,LTD - Private Company Limited by Shares,4719,RETL,Offaly,synthetic
+611774,Greenane Construction Limited,Normal,2006-11-29,LTD - Private Company Limited by Shares,4120,CONS,Wexford,synthetic
+613008,Millstream Supplies Limited,Normal,2014-01-04,LTD - Private Company Limited by Shares,4690,WHOL,Cork,synthetic
+613027,Fernhill Hospitality DAC,Normal,1999-12-20,LTD - Private Company Limited by Shares,5610,HOSP,Limerick,synthetic
+613350,Glenbrook Medical DAC,Normal,1998-03-17,LTD - Private Company Limited by Shares,8621,HLTH,Galway,synthetic
+614092,Silverstrand Property DAC,Normal,2018-06-04,LTD - Private Company Limited by Shares,6820,PROP,Cork,synthetic
+614422,Ballyhale Software Limited,Normal,2016-11-25,LTD - Private Company Limited by Shares,6201,ICT,Meath,synthetic
+617157,Larchfield Care Services Limited,Normal,1998-02-14,LTD - Private Company Limited by Shares,8621,HLTH,Kerry,synthetic
+619072,Bramblehill Outlets DAC,Normal,1999-10-06,LTD - Private Company Limited by Shares,4719,RETL,Cork,synthetic
+619294,Cairn Catering Limited,Normal,1999-10-13,LTD - Private Company Limited by Shares,5610,HOSP,Dublin,synthetic
+620444,Oakfield Plastics Limited,Normal,2016-06-27,LTD - Private Company Limited by Shares,2511,MANU,Cork,synthetic
+620507,Northgate Engineering DAC,Normal,2016-04-12,LTD - Private Company Limited by Shares,2511,MANU,Cork,synthetic
+621121,Harbour Hospitality DAC,Normal,1991-04-12,LTD - Private Company Limited by Shares,5610,HOSP,Dublin,synthetic
+621401,Larchfield Retail Limited,Normal,2016-02-14,LTD - Private Company Limited by Shares,4719,RETL,Laois,synthetic
+622130,Rathcool Advisory Limited,Normal,1995-05-12,LTD - Private Company Limited by Shares,6920,PROF,Kilkenny,synthetic
+623569,Seaview Care Services DAC,Normal,1993-12-13,LTD - Private Company Limited by Shares,8621,HLTH,Dublin,synthetic
+623763,Lismore Catering DAC,Normal,2009-09-10,LTD - Private Company Limited by Shares,5610,HOSP,Dublin,synthetic
+624176,Rathcool Data Systems DAC,Normal,1993-01-05,LTD - Private Company Limited by Shares,6201,ICT,Dublin,synthetic
+624478,Ashgrove Design Limited,Normal,2001-12-01,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+625998,Beacon Distribution Limited,Normal,2014-07-30,LTD - Private Company Limited by Shares,4690,WHOL,Waterford,synthetic
+627784,Knockmore Imports DAC,Normal,2000-01-03,LTD - Private Company Limited by Shares,4690,WHOL,Dublin,synthetic
+629457,Bramblehill Distribution Limited,Normal,2014-01-21,LTD - Private Company Limited by Shares,4690,WHOL,Kildare,synthetic
+630342,Marlfield Holdings Limited,Normal,1998-03-02,LTD - Private Company Limited by Shares,6820,PROP,Limerick,synthetic
+630404,Fernhill Developments DAC,Normal,2004-05-11,LTD - Private Company Limited by Shares,4120,CONS,Kildare,synthetic
+630653,Tullow Home & Garden Limited,Normal,2006-02-01,LTD - Private Company Limited by Shares,4719,RETL,Donegal,synthetic
+634210,Kilbrack Foods Limited,Normal,2017-07-22,LTD - Private Company Limited by Shares,2511,MANU,Cork,synthetic
+634856,Atlantic Logistics Limited,Normal,2016-05-31,LTD - Private Company Limited by Shares,4941,TRAN,Cork,synthetic
+634925,Millstream Stores DAC,Normal,1992-10-27,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+636492,Silverstrand Clinics DAC,Normal,2009-03-24,LTD - Private Company Limited by Shares,8621,HLTH,Dublin,synthetic
+636586,Drumlin Dental Limited,Normal,2016-12-01,LTD - Private Company Limited by Shares,8621,HLTH,Waterford,synthetic
+637566,Corrib Transport Limited,Normal,1997-11-02,LTD - Private Company Limited by Shares,4941,TRAN,Longford,synthetic
+637707,Moyvalley Plastics Limited,Normal,2007-08-09,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+638074,Westlink Engineering Services Limited,Normal,2018-02-14,LTD - Private Company Limited by Shares,6920,PROF,Roscommon,synthetic
+641688,Slaney Home & Garden Limited,Normal,2011-04-26,LTD - Private Company Limited by Shares,4719,RETL,Cork,synthetic
+642050,Bramblehill Civil Engineering DAC,Normal,2007-03-21,LTD - Private Company Limited by Shares,4120,CONS,Limerick,synthetic
+643170,Castlepark Accountants Limited,Normal,2007-05-03,LTD - Private Company Limited by Shares,6920,PROF,Kerry,synthetic
+643559,Stonebridge Construction Limited,Normal,2010-05-09,LTD - Private Company Limited by Shares,4120,CONS,Cork,synthetic
+644773,Castlepark Groundworks DAC,Normal,2011-10-09,LTD - Private Company Limited by Shares,4120,CONS,Cork,synthetic
+646223,Stonebridge Stores Limited,Normal,1992-08-01,LTD - Private Company Limited by Shares,4719,RETL,Wexford,synthetic
+646312,Ardmore Manufacturing Limited,Normal,1997-10-21,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+646897,Cairn Networks Limited,Normal,2014-07-07,LTD - Private Company Limited by Shares,6201,ICT,Galway,synthetic
+648036,Slaney Plastics DAC,Normal,2016-12-22,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+648529,Westlink Retail DAC,Normal,2016-06-27,LTD - Private Company Limited by Shares,4719,RETL,Roscommon,synthetic
+649749,Liffey Advisory Limited,Normal,2008-12-08,LTD - Private Company Limited by Shares,6920,PROF,Mayo,synthetic
+653243,Harbour Pharmacy Limited,Normal,1993-11-21,LTD - Private Company Limited by Shares,4719,RETL,Galway,synthetic
+653731,Bramblehill Developments Limited,Normal,2011-09-30,LTD - Private Company Limited by Shares,4120,CONS,Tipperary,synthetic
+653849,Corrib Holdings Limited,Normal,1992-08-14,LTD - Private Company Limited by Shares,6820,PROP,Dublin,synthetic
+654980,Inishfree Lettings DAC,Normal,2001-03-01,LTD - Private Company Limited by Shares,6820,PROP,Meath,synthetic
+655238,Abbeyview Foods DAC,Normal,2000-01-25,LTD - Private Company Limited by Shares,2511,MANU,Limerick,synthetic
+655305,Larchfield Accountants Limited,Normal,2013-02-01,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+655459,Seaview Builders Limited,Normal,1996-02-04,LTD - Private Company Limited by Shares,4120,CONS,Longford,synthetic
+655927,Dunmore Transport Limited,Normal,1999-04-18,LTD - Private Company Limited by Shares,4941,TRAN,Dublin,synthetic
+656092,Carraig Pharmacy DAC,Normal,1992-07-29,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+657007,Silverstrand Retail Limited,Normal,2002-05-18,LTD - Private Company Limited by Shares,4719,RETL,Meath,synthetic
+658782,Hazelwood Groundworks Limited,Normal,2007-09-16,LTD - Private Company Limited by Shares,4120,CONS,Louth,synthetic
+659685,Boyne Pharmacy Limited,Normal,2005-04-25,LTD - Private Company Limited by Shares,4719,RETL,Galway,synthetic
+659878,Drumlin Consulting Limited,Normal,2001-10-12,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+660296,Slaney Restaurants Limited,Normal,1993-04-21,LTD - Private Company Limited by Shares,5610,HOSP,Galway,synthetic
+660483,Westlink Construction DAC,Normal,2001-04-17,LTD - Private Company Limited by Shares,4120,CONS,Kilkenny,synthetic
+660707,Stonebridge Wholesale Limited,Normal,2015-11-22,LTD - Private Company Limited by Shares,4690,WHOL,Limerick,synthetic
+660847,Hazelwood Trading DAC,Normal,2012-11-01,LTD - Private Company Limited by Shares,4690,WHOL,Dublin,synthetic
+660913,Inishfree Hospitality DAC,Normal,2017-12-06,LTD - Private Company Limited by Shares,5610,HOSP,Dublin,synthetic
+661812,Silverstrand Fabrication Limited,Normal,1993-01-31,LTD - Private Company Limited by Shares,2511,MANU,Cork,synthetic
+662738,Fernhill Estates Limited,Normal,1996-04-23,LTD - Private Company Limited by Shares,6820,PROP,Dublin,synthetic
+663751,Copperbeech Haulage Limited,Normal,2005-04-25,LTD - Private Company Limited by Shares,4941,TRAN,Dublin,synthetic
+664519,Corrib Home & Garden DAC,Normal,2001-11-06,LTD - Private Company Limited by Shares,4719,RETL,Limerick,synthetic
+665094,Drumlin Technologies Limited,Normal,1999-10-20,LTD - Private Company Limited by Shares,6201,ICT,Clare,synthetic
+665194,Midland Lettings Limited,Normal,1998-12-03,LTD - Private Company Limited by Shares,6820,PROP,Wicklow,synthetic
+665332,Glenbrook Hospitality DAC,Normal,2000-07-05,LTD - Private Company Limited by Shares,5610,HOSP,Dublin,synthetic
+665338,Westlink Developments DAC,Normal,2010-01-20,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+665961,Copperbeech Logistics Limited,Normal,2016-03-11,LTD - Private Company Limited by Shares,4941,TRAN,Waterford,synthetic
+666518,Silverstrand Civil Engineering Limited,Normal,2001-02-09,LTD - Private Company Limited by Shares,4120,CONS,Mayo,synthetic
+667165,Hazelwood Software DAC,Normal,1998-02-18,LTD - Private Company Limited by Shares,6201,ICT,Cork,synthetic
+668159,Moyvalley Logistics Limited,Normal,2003-03-05,LTD - Private Company Limited by Shares,4941,TRAN,Clare,synthetic
+669186,Greenane Outlets Limited,Normal,2009-11-13,LTD - Private Company Limited by Shares,4719,RETL,Louth,synthetic
+669938,Ardmore Networks Limited,Normal,2000-08-21,LTD - Private Company Limited by Shares,6201,ICT,Dublin,synthetic
+669949,Abbeyview Engineering Services DAC,Normal,2007-05-25,LTD - Private Company Limited by Shares,6920,PROF,Sligo,synthetic
+670182,Brackenridge Catering Limited,Normal,1992-03-30,LTD - Private Company Limited by Shares,5610,HOSP,Dublin,synthetic
+670292,Greenane Developments Limited,Normal,1999-08-25,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+670700,Castlepark Dental Limited,Normal,2002-09-11,LTD - Private Company Limited by Shares,8621,HLTH,Dublin,synthetic
+670845,Rathcool Consulting Limited,Normal,2000-01-15,LTD - Private Company Limited by Shares,6920,PROF,Cork,synthetic
+671950,Clonmore Home & Garden Limited,Normal,2006-08-12,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+672740,Corrib Engineering Limited,Normal,2004-12-13,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+672811,Fernhill Pharmacy DAC,Normal,2011-06-17,LTD - Private Company Limited by Shares,4719,RETL,Wicklow,synthetic
+673172,Glenbrook Holdings DAC,Normal,2002-06-11,LTD - Private Company Limited by Shares,6820,PROP,Dublin,synthetic
+673320,Lismore Pharmacy Limited,Normal,2010-09-20,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+673812,Knockmore Outlets Limited,Normal,1997-04-30,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+673956,Ballyhale Developments Limited,Normal,2008-01-15,LTD - Private Company Limited by Shares,4120,CONS,Longford,synthetic
+674906,Slaney Supplies DAC,Normal,1997-11-11,LTD - Private Company Limited by Shares,4690,WHOL,Wicklow,synthetic
+676775,Millstream Catering Limited,Normal,1997-06-20,LTD - Private Company Limited by Shares,5610,HOSP,Dublin,synthetic
+676945,Harbour Medical Limited,Normal,2011-04-16,LTD - Private Company Limited by Shares,8621,HLTH,Limerick,synthetic
+676993,Midland Software Limited,Normal,2009-01-28,LTD - Private Company Limited by Shares,6201,ICT,Wexford,synthetic
+677146,Kilbrack Technologies Limited,Normal,2016-10-14,LTD - Private Company Limited by Shares,6201,ICT,Cork,synthetic
+677782,Atlantic Fabrication Limited,Normal,1993-01-14,LTD - Private Company Limited by Shares,2511,MANU,Cork,synthetic
+677931,Glenbrook Digital Limited,Normal,2005-01-10,LTD - Private Company Limited by Shares,6201,ICT,Offaly,synthetic
+678087,Larchfield Catering Limited,Normal,2012-01-20,LTD - Private Company Limited by Shares,5610,HOSP,Dublin,synthetic
+678542,Oakfield Consulting DAC,Normal,1999-08-30,LTD - Private Company Limited by Shares,6920,PROF,Galway,synthetic
+678740,Abbeyview Outlets Limited,Normal,2003-12-04,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+679634,Westlink Advisory DAC,Normal,2005-10-08,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+679679,Dunmore Wholesale Limited,Normal,2006-05-14,LTD - Private Company Limited by Shares,4690,WHOL,Dublin,synthetic
+681867,Westlink Investments DAC,Normal,2006-09-20,LTD - Private Company Limited by Shares,6820,PROP,Kildare,synthetic
+682716,Clonmore Groundworks DAC,Normal,2001-03-25,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+682950,Seaview Retail Limited,Normal,1996-02-29,LTD - Private Company Limited by Shares,4719,RETL,Tipperary,synthetic
+683752,Slaney Pharmacy Limited,Normal,2006-11-29,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+686281,Inishfree Inns Limited,Normal,2016-09-30,LTD - Private Company Limited by Shares,5610,HOSP,Cork,synthetic
+687758,Knockmore Hotels Limited,Normal,2014-07-31,LTD - Private Company Limited by Shares,5610,HOSP,Galway,synthetic
+688187,Stonebridge Catering Limited,Normal,1998-08-25,LTD - Private Company Limited by Shares,5610,HOSP,Galway,synthetic
+689797,Carraig Developments Limited,Normal,1999-07-03,LTD - Private Company Limited by Shares,4120,CONS,Louth,synthetic
+689966,Clonmore Manufacturing Limited,Normal,1995-09-10,LTD - Private Company Limited by Shares,2511,MANU,Cork,synthetic
+690423,Fernhill Plastics Limited,Normal,1993-10-12,LTD - Private Company Limited by Shares,2511,MANU,Mayo,synthetic
+690737,Bramblehill Fabrication Limited,Normal,1999-05-06,LTD - Private Company Limited by Shares,2511,MANU,Louth,synthetic
+692615,Tullow Developments Limited,Normal,2012-07-08,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+692669,Kilbrack Data Systems DAC,Normal,1997-05-17,LTD - Private Company Limited by Shares,6201,ICT,Cork,synthetic
+693362,Copperbeech Engineering Limited,Normal,1991-02-16,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+694567,Drumlin Restaurants Limited,Normal,2011-01-23,LTD - Private Company Limited by Shares,5610,HOSP,Kildare,synthetic
+694569,Westlink Healthcare DAC,Normal,2004-11-12,LTD - Private Company Limited by Shares,8621,HLTH,Cork,synthetic
+696036,Inishfree Consulting Limited,Normal,1995-05-12,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+696349,Knockmore Design DAC,Normal,2001-06-05,LTD - Private Company Limited by Shares,6920,PROF,Wicklow,synthetic
+696711,Millstream Dental DAC,Normal,2014-01-21,LTD - Private Company Limited by Shares,8621,HLTH,Dublin,synthetic
+697054,Liffey Trading DAC,Normal,2004-06-11,LTD - Private Company Limited by Shares,4690,WHOL,Clare,synthetic
+699918,Brackenridge Hospitality DAC,Normal,2006-09-28,LTD - Private Company Limited by Shares,5610,HOSP,Monaghan,synthetic
+699962,Seaview Consulting Limited,Normal,2008-04-12,LTD - Private Company Limited by Shares,6920,PROF,Cork,synthetic
+701205,Greenane Builders Limited,Normal,2000-09-25,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+701960,Ashgrove Engineering DAC,Normal,2017-01-13,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+703267,Beacon Foods DAC,Normal,1994-06-15,LTD - Private Company Limited by Shares,2511,MANU,Limerick,synthetic
+703981,Ardmore Digital Limited,Normal,2009-11-02,LTD - Private Company Limited by Shares,6201,ICT,Wexford,synthetic
+704406,Riverside Civil Engineering Limited,Normal,1992-07-22,LTD - Private Company Limited by Shares,4120,CONS,Clare,synthetic
+704463,Beacon Estates Limited,Normal,2009-10-11,LTD - Private Company Limited by Shares,6820,PROP,Dublin,synthetic
+704534,Northgate Stores Limited,Normal,1994-11-03,LTD - Private Company Limited by Shares,4719,RETL,Cork,synthetic
+704669,Fernhill Manufacturing Limited,Normal,1991-08-03,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+704748,Ballyhale Property Limited,Normal,2015-03-22,LTD - Private Company Limited by Shares,6820,PROP,Kildare,synthetic
+705801,Kilbrack Fabrication DAC,Normal,2001-02-20,LTD - Private Company Limited by Shares,2511,MANU,Limerick,synthetic
+705893,Millstream Trading Limited,Normal,2016-03-05,LTD - Private Company Limited by Shares,4690,WHOL,Offaly,synthetic
+705906,Kilbrack Care Services Limited,Normal,1995-12-31,LTD - Private Company Limited by Shares,8621,HLTH,Tipperary,synthetic
+707130,Atlantic Civil Engineering Limited,Normal,2016-08-04,LTD - Private Company Limited by Shares,4120,CONS,Cork,synthetic
+707286,Midland Wholesale Limited,Normal,1993-02-04,LTD - Private Company Limited by Shares,4690,WHOL,Wicklow,synthetic
+707827,Inishfree Developments Limited,Normal,1999-04-04,LTD - Private Company Limited by Shares,4120,CONS,Tipperary,synthetic
+707873,Cairn Retail Limited,Normal,2011-07-24,LTD - Private Company Limited by Shares,4719,RETL,Offaly,synthetic
+708369,Beacon Catering Limited,Normal,1992-11-09,LTD - Private Company Limited by Shares,5610,HOSP,Cork,synthetic
+708613,Northgate Distribution Limited,Normal,1992-10-15,LTD - Private Company Limited by Shares,4690,WHOL,Dublin,synthetic
+708765,Harbour Holdings DAC,Normal,1998-06-23,LTD - Private Company Limited by Shares,6820,PROP,Limerick,synthetic
+709172,Northgate Foods Limited,Normal,1997-04-25,LTD - Private Company Limited by Shares,2511,MANU,Galway,synthetic
+709779,Bramblehill Investments Limited,Normal,1991-12-16,LTD - Private Company Limited by Shares,6820,PROP,Tipperary,synthetic
+711414,Glenbrook Accountants Limited,Normal,1991-12-04,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+713433,Oakfield Builders Limited,Normal,2012-06-22,LTD - Private Company Limited by Shares,4120,CONS,Cork,synthetic
+714526,Seaview Restaurants Limited,Normal,2005-04-22,LTD - Private Company Limited by Shares,5610,HOSP,Galway,synthetic
+715060,Clonmore Wholesale Limited,Normal,2017-09-02,LTD - Private Company Limited by Shares,4690,WHOL,Dublin,synthetic
+717848,Ardmore Restaurants Limited,Normal,1994-07-28,LTD - Private Company Limited by Shares,5610,HOSP,Tipperary,synthetic
+718440,Castlepark Outlets Limited,Normal,2015-04-28,LTD - Private Company Limited by Shares,4719,RETL,Waterford,synthetic
+718620,Harbour Consulting Limited,Normal,1996-01-16,LTD - Private Company Limited by Shares,6920,PROF,Cork,synthetic
+719088,Beacon Engineering Services DAC,Normal,2006-06-24,LTD - Private Company Limited by Shares,6920,PROF,Galway,synthetic
+719092,Riverside Pharmacy DAC,Normal,2004-06-19,LTD - Private Company Limited by Shares,4719,RETL,Galway,synthetic
+719276,Carraig Foods Limited,Normal,1991-01-13,LTD - Private Company Limited by Shares,2511,MANU,Waterford,synthetic
+719609,Dunmore Restaurants DAC,Normal,1991-02-16,LTD - Private Company Limited by Shares,5610,HOSP,Dublin,synthetic
+719719,Beacon Trading Limited,Normal,1994-04-24,LTD - Private Company Limited by Shares,4690,WHOL,Meath,synthetic
+720658,Abbeyview Restaurants Limited,Normal,1999-05-14,LTD - Private Company Limited by Shares,5610,HOSP,Dublin,synthetic
+720769,Seaview Networks DAC,Normal,2016-07-16,LTD - Private Company Limited by Shares,6201,ICT,Waterford,synthetic
+722830,Fernhill Investments DAC,Normal,1995-01-26,LTD - Private Company Limited by Shares,6820,PROP,Mayo,synthetic
+723925,Abbeyview Investments Limited,Normal,2016-07-02,LTD - Private Company Limited by Shares,6820,PROP,Limerick,synthetic
+725837,Greenane Transport Limited,Normal,1993-06-26,LTD - Private Company Limited by Shares,4941,TRAN,Sligo,synthetic
+726738,Liffey Pharmacy Limited,Normal,1990-03-08,LTD - Private Company Limited by Shares,4719,RETL,Cork,synthetic
+726967,Dunmore Engineering Limited,Normal,1990-07-13,LTD - Private Company Limited by Shares,2511,MANU,Dublin,synthetic
+727548,Northgate Builders Limited,Normal,2017-04-08,LTD - Private Company Limited by Shares,4120,CONS,Cork,synthetic
+729272,Knockmore Data Systems Limited,Normal,2007-04-14,LTD - Private Company Limited by Shares,6201,ICT,Cork,synthetic
+729515,Slaney Retail Limited,Normal,1992-10-08,LTD - Private Company Limited by Shares,4719,RETL,Donegal,synthetic
+730479,Riverside Hotels Limited,Normal,2015-12-31,LTD - Private Company Limited by Shares,5610,HOSP,Mayo,synthetic
+732002,Hazelwood Imports Limited,Normal,2013-11-18,LTD - Private Company Limited by Shares,4690,WHOL,Dublin,synthetic
+732050,Harbour Catering Limited,Normal,2017-11-21,LTD - Private Company Limited by Shares,5610,HOSP,Limerick,synthetic
+733262,Ardmore Developments Limited,Normal,2013-05-08,LTD - Private Company Limited by Shares,4120,CONS,Cork,synthetic
+733889,Carraig Accountants Limited,Normal,2018-02-11,LTD - Private Company Limited by Shares,6920,PROF,Tipperary,synthetic
+737449,Silverstrand Builders Limited,Normal,2011-09-28,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+737700,Ashgrove Wholesale DAC,Normal,1990-08-20,LTD - Private Company Limited by Shares,4690,WHOL,Dublin,synthetic
+738094,Tullow Engineering Limited,Normal,2009-09-27,LTD - Private Company Limited by Shares,2511,MANU,Wicklow,synthetic
+738603,Larchfield Stores Limited,Normal,1992-10-19,LTD - Private Company Limited by Shares,4719,RETL,Cork,synthetic
+739061,Atlantic Groundworks Limited,Normal,2012-10-22,LTD - Private Company Limited by Shares,4120,CONS,Wexford,synthetic
+739608,Glenbrook Stores Limited,Normal,2016-06-16,LTD - Private Company Limited by Shares,4719,RETL,Roscommon,synthetic
+740423,Abbeyview Construction Limited,Normal,2003-03-04,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+741879,Northgate Property Limited,Normal,2005-10-31,LTD - Private Company Limited by Shares,6820,PROP,Waterford,synthetic
+741916,Knockmore Accountants Limited,Normal,2001-10-20,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+742588,Ardmore Consulting Limited,Normal,1997-10-11,LTD - Private Company Limited by Shares,6920,PROF,Kildare,synthetic
+742618,Inishfree Restaurants Limited,Normal,2002-09-05,LTD - Private Company Limited by Shares,5610,HOSP,Dublin,synthetic
+744897,Riverside Accountants Limited,Normal,2011-04-11,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+745046,Abbeyview Haulage Limited,Normal,2004-11-15,LTD - Private Company Limited by Shares,4941,TRAN,Dublin,synthetic
+745098,Seaview Couriers Limited,Normal,1993-07-13,LTD - Private Company Limited by Shares,4941,TRAN,Wicklow,synthetic
+746193,Millstream Builders Limited,Normal,1990-03-31,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+746250,Midland Logistics Limited,Normal,2017-04-30,LTD - Private Company Limited by Shares,4941,TRAN,Cork,synthetic
+746392,Rathcool Groundworks Limited,Normal,2007-06-14,LTD - Private Company Limited by Shares,4120,CONS,Cork,synthetic
+746692,Greenane Couriers DAC,Normal,1996-11-03,LTD - Private Company Limited by Shares,4941,TRAN,Laois,synthetic
+747146,Hazelwood Builders Limited,Normal,1994-04-17,LTD - Private Company Limited by Shares,4120,CONS,Dublin,synthetic
+747257,Westlink Home & Garden Limited,Normal,2005-05-07,LTD - Private Company Limited by Shares,4719,RETL,Mayo,synthetic
+747820,Lismore Catering Limited,Normal,2009-10-08,LTD - Private Company Limited by Shares,5610,HOSP,Westmeath,synthetic
+750697,Tullow Outlets DAC,Normal,2011-07-26,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+752603,Castlepark Civil Engineering Limited,Normal,2015-04-04,LTD - Private Company Limited by Shares,4120,CONS,Donegal,synthetic
+752883,Glenbrook Trading Limited,Normal,2007-01-17,LTD - Private Company Limited by Shares,4690,WHOL,Kildare,synthetic
+752960,Greenane Pharmacy Limited,Normal,1998-06-03,LTD - Private Company Limited by Shares,4719,RETL,Kildare,synthetic
+753919,Larchfield Advisory Limited,Normal,1994-04-21,LTD - Private Company Limited by Shares,6920,PROF,Tipperary,synthetic
+753931,Riverside Networks Limited,Normal,2014-05-05,LTD - Private Company Limited by Shares,6201,ICT,Cork,synthetic
+754826,Cairn Civil Engineering Limited,Normal,2003-05-12,LTD - Private Company Limited by Shares,4120,CONS,Meath,synthetic
+755377,Beacon Imports Limited,Normal,1991-09-23,LTD - Private Company Limited by Shares,4690,WHOL,Dublin,synthetic
+755390,Marlfield Trading Limited,Normal,2000-06-29,LTD - Private Company Limited by Shares,4690,WHOL,Westmeath,synthetic
+755446,Rathcool Design Limited,Normal,2002-09-20,LTD - Private Company Limited by Shares,6920,PROF,Dublin,synthetic
+756200,Oakfield Pharmacy Limited,Normal,1994-01-14,LTD - Private Company Limited by Shares,4719,RETL,Dublin,synthetic
+756769,Clonmore Technologies Limited,Normal,2009-05-07,LTD - Private Company Limited by Shares,6201,ICT,Cork,synthetic
+756932,Northgate Inns Limited,Normal,2006-11-01,LTD - Private Company Limited by Shares,5610,HOSP,Dublin,synthetic
+757667,Seaview Estates DAC,Normal,2010-02-28,LTD - Private Company Limited by Shares,6820,PROP,Wicklow,synthetic
+757810,Abbeyview Trading Limited,Normal,2002-06-16,LTD - Private Company Limited by Shares,4690,WHOL,Dublin,synthetic
+757877,Knockmore Digital Limited,Normal,2014-06-29,LTD - Private Company Limited by Shares,6201,ICT,Kerry,synthetic
+758348,Carraig Wholesale Limited,Normal,2000-10-19,LTD - Private Company Limited by Shares,4690,WHOL,Cork,synthetic
+758694,Boyne Distribution Limited,Normal,1990-06-06,LTD - Private Company Limited by Shares,4690,WHOL,Meath,synthetic
+758916,Stonebridge Trading Limited,Normal,1997-06-18,LTD - Private Company Limited by Shares,4690,WHOL,Kerry,synthetic
+759405,Stonebridge Healthcare Limited,Normal,2017-02-25,LTD - Private Company Limited by Shares,8621,HLTH,Cork,synthetic
+759603,Fernhill Supplies Limited,Normal,1994-06-09,LTD - Private Company Limited by Shares,4690,WHOL,Westmeath,synthetic
+759896,Ardmore Groundworks Limited,Normal,2004-05-14,LTD - Private Company Limited by Shares,4120,CONS,Galway,synthetic
+759946,Drumlin Couriers DAC,Normal,2015-04-05,LTD - Private Company Limited by Shares,4941,TRAN,Carlow,synthetic

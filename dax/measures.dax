@@ -1,0 +1,235 @@
+// =============================================================================
+// DAX measures - Corporate Tax Compliance Risk Dashboard
+// Create a blank table called _Measures (Enter Data > OK) and add these to it.
+// Display folders are given in [brackets] in each section header.
+//
+// Model (see docs/dashboard_spec.md):
+//   Sector[sector_code]  1 --> *  Company[sector_code]
+//   Company[company_num] 1 --> *  Filing[company_num]
+//   Company[company_num] 1 <-> 1  RiskScore[company_num]     (both directions)
+//   Company[company_num] 1 --> *  BenfordDigits[company_num]
+//
+// The rule-based score at the bottom reproduces v_company_risk_indicators in
+// sql/risk_indicators.sql. [Score Check vs SQL] should be 0 for every company.
+// =============================================================================
+
+
+// ---- [1 Totals] -------------------------------------------------------------
+
+Total Turnover = SUM ( Filing[turnover] )
+
+Total VAT Declared = SUM ( Filing[vat_declared] )
+
+Total CT Paid = SUM ( Filing[ct_paid] )
+
+Companies = DISTINCTCOUNT ( Filing[company_num] )
+
+Returns Due = COUNTROWS ( Filing )
+
+Latest Tax Year = CALCULATE ( MAX ( Filing[tax_year] ), REMOVEFILTERS () )
+
+
+// ---- [2 VAT vs sector] ------------------------------------------------------
+
+// Aggregate ratio for whatever is in context (one company-year, a company, a sector...)
+VAT Ratio = DIVIDE ( [Total VAT Declared], [Total Turnover] )
+
+// Median of the company-level VAT ratio across ALL companies in the sector(s) and
+// year(s) currently in context, ignoring every other filter (company, band, county).
+Sector Median VAT Ratio =
+VAR _sectors = VALUES ( Filing[sector_code] )
+VAR _years   = VALUES ( Filing[tax_year] )
+RETURN
+    CALCULATE ( MEDIAN ( Filing[vat_ratio] ), REMOVEFILTERS (), _sectors, _years )
+
+VAT % Deviation from Sector =
+VAR _company = [VAT Ratio]
+VAR _sector  = [Sector Median VAT Ratio]
+RETURN
+    IF ( NOT ISBLANK ( _company ) && _sector > 0, _company / _sector - 1 )
+
+// Average deviation over the last two tax years (the figure the risk score uses)
+VAT Deviation Last 2 Years =
+VAR _latest = [Latest Tax Year]
+RETURN
+    AVERAGEX (
+        FILTER ( ALL ( Filing[tax_year] ), Filing[tax_year] >= _latest - 1 ),
+        [VAT % Deviation from Sector]
+    )
+
+// Companies whose VAT ratio is more than 30% below their sector median
+Companies VAT 30pct Below Sector =
+COUNTROWS (
+    FILTER ( VALUES ( Filing[company_num] ), [VAT % Deviation from Sector] < -0.30 )
+)
+
+
+// ---- [3 Year-on-year change] ------------------------------------------------
+
+YoY Turnover Change =
+VAR _y    = MAX ( Filing[tax_year] )
+VAR _cur  = CALCULATE ( [Total Turnover], Filing[tax_year] = _y )
+VAR _prev = CALCULATE ( [Total Turnover], Filing[tax_year] = _y - 1 )
+RETURN
+    IF ( _prev > 0, _cur / _prev - 1 )
+
+Sector Median YoY Turnover Change =
+VAR _sectors = VALUES ( Filing[sector_code] )
+VAR _years   = VALUES ( Filing[tax_year] )
+RETURN
+    CALCULATE ( MEDIAN ( Filing[yoy_turnover_change] ), REMOVEFILTERS (), _sectors, _years )
+
+// Percentage points; negative = fell further than the sector
+Turnover Change vs Sector =
+VAR _c = [YoY Turnover Change]
+RETURN
+    IF ( NOT ISBLANK ( _c ), _c - [Sector Median YoY Turnover Change] )
+
+YoY CT Change =
+VAR _y    = MAX ( Filing[tax_year] )
+VAR _cur  = CALCULATE ( [Total CT Paid], Filing[tax_year] = _y )
+VAR _prev = CALCULATE ( [Total CT Paid], Filing[tax_year] = _y - 1 )
+RETURN
+    IF ( _prev >= 5000, _cur / _prev - 1 )          // ignore swings off a tiny base
+
+Sector Median YoY CT Change =
+VAR _sectors = VALUES ( Filing[sector_code] )
+VAR _years   = VALUES ( Filing[tax_year] )
+RETURN
+    CALCULATE ( MEDIAN ( Filing[yoy_ct_change] ), REMOVEFILTERS (), _sectors, _years )
+
+CT Change vs Sector =
+VAR _c = [YoY CT Change]
+RETURN
+    IF ( NOT ISBLANK ( _c ), _c - [Sector Median YoY CT Change] )
+
+Worst Turnover Change vs Sector =
+MINX ( ALL ( Filing[tax_year] ), [Turnover Change vs Sector] )
+
+Worst CT Change vs Sector =
+MINX ( ALL ( Filing[tax_year] ), [CT Change vs Sector] )
+
+
+// ---- [4 Filing behaviour] ---------------------------------------------------
+
+Late Filings = CALCULATE ( COUNTROWS ( Filing ), Filing[days_late] > 0 ) + 0
+
+Seriously Late Filings = CALCULATE ( COUNTROWS ( Filing ), Filing[days_late] > 60 ) + 0
+
+Returns Not Filed = SUM ( Filing[not_filed] ) + 0
+
+On-time Filing Rate = 1 - DIVIDE ( [Late Filings], [Returns Due] )
+
+Avg Days Late (late returns only) =
+CALCULATE ( AVERAGE ( Filing[days_late] ), Filing[days_late] > 0 )
+
+// Companies with 3+ late returns across all years
+Repeat Late Filers =
+COUNTROWS (
+    FILTER (
+        VALUES ( Filing[company_num] ),
+        CALCULATE ( [Late Filings], ALL ( Filing[tax_year] ) ) >= 3
+    )
+)
+
+
+// ---- [5 Benford] ------------------------------------------------------------
+
+Benford Observed Share =
+DIVIDE (
+    SUM ( BenfordDigits[observed_count] ),
+    CALCULATE ( SUM ( BenfordDigits[observed_count] ), ALL ( BenfordDigits[digit] ) )
+)
+
+Benford Expected Share = AVERAGE ( BenfordDigits[expected_share] )
+
+Benford Gap = [Benford Observed Share] - [Benford Expected Share]
+
+Benford Chi-square = SELECTEDVALUE ( RiskScore[benford_chi_square] )
+
+Companies Failing Benford =
+CALCULATE ( COUNTROWS ( RiskScore ), RiskScore[benford_conformity] = "Strong deviation" )
+
+
+// ---- [6 Risk score] ---------------------------------------------------------
+// Sliding-scale points per indicator, max 100. Same thresholds as the SQL view.
+
+Pts VAT =
+VAR _dev = [VAT Deviation Last 2 Years]
+RETURN 25 * MAX ( 0, MIN ( 1, ( -_dev - 0.15 ) / 0.30 ) )
+
+Pts Turnover Drop =
+VAR _w = [Worst Turnover Change vs Sector]
+RETURN 20 * MAX ( 0, MIN ( 1, ( -_w - 0.20 ) / 0.40 ) )
+
+Pts CT Drop =
+VAR _w = [Worst CT Change vs Sector]
+RETURN 10 * MAX ( 0, MIN ( 1, ( -_w - 0.60 ) / 0.40 ) )
+
+Pts Late Filing =
+VAR _n = CALCULATE ( [Late Filings], ALL ( Filing[tax_year] ) )
+RETURN 20 * MAX ( 0, MIN ( 1, ( _n - 1 ) / 3 ) )
+
+Pts Benford =
+VAR _chi = [Benford Chi-square]
+RETURN 25 * MAX ( 0, MIN ( 1, ( _chi - 20.09 ) / 40 ) )
+
+// Only meaningful for one company at a time
+Rule Risk Score =
+IF (
+    HASONEVALUE ( Company[company_num] ),
+    ROUND ( [Pts VAT] + [Pts Turnover Drop] + [Pts CT Drop] + [Pts Late Filing] + [Pts Benford], 1 )
+)
+
+Model Risk Probability = SELECTEDVALUE ( RiskScore[model_risk_probability] )
+
+// 50% transparent rules, 50% random-forest probability (same as src/risk_model.py)
+Combined Risk Score =
+IF (
+    HASONEVALUE ( Company[company_num] ),
+    ROUND ( 0.5 * [Rule Risk Score] + 50 * [Model Risk Probability], 1 )
+)
+
+Combined Risk Band =
+VAR _s = [Combined Risk Score]
+RETURN
+    SWITCH ( TRUE (), ISBLANK ( _s ), BLANK (), _s > 35, "High", _s > 15, "Medium", "Low" )
+
+// QA: should be 0 (or within rounding) for every company
+Score Check vs SQL = [Rule Risk Score] - SELECTEDVALUE ( RiskScore[rule_risk_score] )
+
+// Portfolio-level counts (work at any level)
+High Risk Companies =
+CALCULATE ( COUNTROWS ( RiskScore ), RiskScore[combined_risk_band] = "High" ) + 0
+
+Medium Risk Companies =
+CALCULATE ( COUNTROWS ( RiskScore ), RiskScore[combined_risk_band] = "Medium" ) + 0
+
+% Companies High Risk = DIVIDE ( [High Risk Companies], COUNTROWS ( RiskScore ) )
+
+Avg Combined Risk Score = AVERAGE ( RiskScore[combined_risk_score] )
+
+// Turnover held by High-risk companies in context - a rough "exposure" figure
+Turnover at High Risk =
+CALCULATE ( [Total Turnover], RiskScore[combined_risk_band] = "High" )
+
+
+// ---- [7 Drill-down helpers] -------------------------------------------------
+
+Selected Company Title =
+IF (
+    HASONEVALUE ( Company[company_num] ),
+    SELECTEDVALUE ( Company[company_label] ) & "  |  " & SELECTEDVALUE ( Company[sector_name] ),
+    "Select a company"
+)
+
+Risk Reasons = SELECTEDVALUE ( RiskScore[risk_reasons], "Select a company" )
+
+// Conditional-format colour for band columns (Format > Cell elements > Field value)
+Band Colour =
+SWITCH (
+    SELECTEDVALUE ( RiskScore[combined_risk_band] ),
+    "High", "#C0392B",
+    "Medium", "#E67E22",
+    "#7F8C8D"
+)

@@ -1,0 +1,62 @@
+company_num,anomaly_type,from_year,description
+124506,fabricated_invoices,,Purchase invoices behind VAT input claims look invented
+147072,turnover_drop,2022,Declared turnover cut to about 43% from 2022 with no sector-wide cause
+147072,late_filing,2019,5 of 6 returns filed late or not filed
+188332,turnover_drop,2022,Declared turnover cut to about 44% from 2022 with no sector-wide cause
+207388,late_filing,2020,5 of 6 returns filed late or not filed
+240008,fabricated_invoices,,Purchase invoices behind VAT input claims look invented
+255999,turnover_drop,2024,Declared turnover cut to about 53% from 2024 with no sector-wide cause
+259214,late_filing,2019,5 of 6 returns filed late or not filed
+280034,turnover_drop,2023,Declared turnover cut to about 31% from 2023 with no sector-wide cause
+281909,under_declared_vat,2022,Net VAT declared at about 73% of the true figure from 2022
+282940,turnover_drop,2022,Declared turnover cut to about 42% from 2022 with no sector-wide cause
+283686,under_declared_vat,2022,Net VAT declared at about 52% of the true figure from 2022
+297584,turnover_drop,2022,Declared turnover cut to about 47% from 2022 with no sector-wide cause
+300113,under_declared_vat,2022,Net VAT declared at about 51% of the true figure from 2022
+300113,turnover_drop,2024,Declared turnover cut to about 54% from 2024 with no sector-wide cause
+315006,fabricated_invoices,,Purchase invoices behind VAT input claims look invented
+324061,late_filing,2020,3 of 6 returns filed late or not filed
+329493,under_declared_vat,2022,Net VAT declared at about 64% of the true figure from 2022
+350798,late_filing,2019,4 of 6 returns filed late or not filed
+365796,turnover_drop,2022,Declared turnover cut to about 48% from 2022 with no sector-wide cause
+365796,late_filing,2019,3 of 6 returns filed late or not filed
+377771,late_filing,2020,4 of 6 returns filed late or not filed
+387430,fabricated_invoices,,Purchase invoices behind VAT input claims look invented
+408888,fabricated_invoices,,Purchase invoices behind VAT input claims look invented
+440052,late_filing,2019,4 of 6 returns filed late or not filed
+467864,late_filing,2019,4 of 6 returns filed late or not filed
+489810,fabricated_invoices,,Purchase invoices behind VAT input claims look invented
+517852,under_declared_vat,2022,Net VAT declared at about 60% of the true figure from 2022
+521203,under_declared_vat,2022,Net VAT declared at about 52% of the true figure from 2022
+527602,under_declared_vat,2022,Net VAT declared at about 72% of the true figure from 2022
+530849,late_filing,2019,5 of 6 returns filed late or not filed
+530849,fabricated_invoices,,Purchase invoices behind VAT input claims look invented
+534630,under_declared_vat,2023,Net VAT declared at about 72% of the true figure from 2023
+534630,turnover_drop,2023,Declared turnover cut to about 50% from 2023 with no sector-wide cause
+535399,fabricated_invoices,,Purchase invoices behind VAT input claims look invented
+543824,under_declared_vat,2023,Net VAT declared at about 64% of the true figure from 2023
+543824,late_filing,2020,4 of 6 returns filed late or not filed
+547289,fabricated_invoices,,Purchase invoices behind VAT input claims look invented
+549410,turnover_drop,2023,Declared turnover cut to about 43% from 2023 with no sector-wide cause
+549410,late_filing,2019,3 of 6 returns filed late or not filed
+551746,under_declared_vat,2023,Net VAT declared at about 47% of the true figure from 2023
+552610,under_declared_vat,2023,Net VAT declared at about 63% of the true figure from 2023
+564650,under_declared_vat,2022,Net VAT declared at about 63% of the true figure from 2022
+568124,turnover_drop,2023,Declared turnover cut to about 52% from 2023 with no sector-wide cause
+583558,fabricated_invoices,,Purchase invoices behind VAT input claims look invented
+583702,late_filing,2020,4 of 6 returns filed late or not filed
+583702,fabricated_invoices,,Purchase invoices behind VAT input claims look invented
+590809,fabricated_invoices,,Purchase invoices behind VAT input claims look invented
+591813,turnover_drop,2023,Declared turnover cut to about 34% from 2023 with no sector-wide cause
+594667,turnover_drop,2023,Declared turnover cut to about 35% from 2023 with no sector-wide cause
+608719,turnover_drop,2022,Declared turnover cut to about 39% from 2022 with no sector-wide cause
+622130,under_declared_vat,2023,Net VAT declared at about 51% of the true figure from 2023
+648529,turnover_drop,2022,Declared turnover cut to about 47% from 2022 with no sector-wide cause
+660707,under_declared_vat,2023,Net VAT declared at about 45% of the true figure from 2023
+660707,late_filing,2019,5 of 6 returns filed late or not filed
+660847,turnover_drop,2022,Declared turnover cut to about 51% from 2022 with no sector-wide cause
+694569,under_declared_vat,2022,Net VAT declared at about 57% of the true figure from 2022
+694569,late_filing,2019,3 of 6 returns filed late or not filed
+696349,turnover_drop,2024,Declared turnover cut to about 40% from 2024 with no sector-wide cause
+696349,fabricated_invoices,,Purchase invoices behind VAT input claims look invented
+709172,late_filing,2019,4 of 6 returns filed late or not filed
